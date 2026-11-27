@@ -19,6 +19,7 @@ return new class extends Migration
             $table->unsignedInteger('category_id');
             $table->boolean('is_active')->default(true);
             $table->unsignedBigInteger('no_urut');
+            $table->text('company_profile')->nullable();
             $table->timestamps();
         });
     }

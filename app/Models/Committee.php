@@ -12,9 +12,14 @@ class Committee extends Model
     protected $fillable = [
         'name',
         'title',
-        'category_id',
+        'category_committee_id',
         'image',
         'no_urut',
         'is_active'
     ];
+
+    public function catCommittee()
+    {
+        return $this->belongsTo(CategoryCommittee::class, 'category_committee_id');
+    }
 }

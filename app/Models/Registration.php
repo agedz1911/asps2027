@@ -21,4 +21,9 @@ class Registration extends Model
         'subtitle',
         'description',
     ];
+
+    public function catReg()
+    {
+        return $this->belongsTo(CategoryReg::class, 'category_id');
+    }
 }

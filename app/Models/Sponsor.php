@@ -9,7 +9,7 @@ class Sponsor extends Model
 {
     use HasFactory;
 
-     protected $fillable = [
+    protected $fillable = [
         'company',
         'logo',
         'website',
@@ -18,4 +18,9 @@ class Sponsor extends Model
         'no_urut',
         'company_profile'
     ];
+
+    public function catSponsor()
+    {
+        return $this->belongsTo(CategorySponsor::class, 'category_id');
+    }
 }

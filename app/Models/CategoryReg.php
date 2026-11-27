@@ -14,4 +14,9 @@ class CategoryReg extends Model
         'wilayah_registration',
         'is_active',
     ];
+
+    public function registrations()
+    {
+        return $this->hasMany(Registration::class);
+    }
 }

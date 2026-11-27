@@ -14,4 +14,9 @@ class CategoryPapper extends Model
         'is_active',
         'sort'
     ];
+
+    public function freepapers()
+    {
+        return $this->hasMany(SchedulePapper::class);
+    }
 }

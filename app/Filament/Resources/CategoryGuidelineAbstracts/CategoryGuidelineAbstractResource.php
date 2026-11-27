@@ -19,9 +19,9 @@ class CategoryGuidelineAbstractResource extends Resource
 {
     protected static ?string $model = CategoryGuidelineAbstract::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::DocumentPlus;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::DocumentText;
     protected static ?string $navigationLabel = 'Category Abstract';
-    protected static string | UnitEnum | null $navigationGroup = 'Abstracts';
+    protected static string | UnitEnum | null $navigationGroup = 'Master Categories';
     public static function form(Schema $schema): Schema
     {
         return CategoryGuidelineAbstractForm::configure($schema);

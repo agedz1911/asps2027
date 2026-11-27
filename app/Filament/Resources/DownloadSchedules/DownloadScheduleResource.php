@@ -21,7 +21,9 @@ class DownloadScheduleResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::DocumentArrowDown;
     protected static ?string $navigationLabel = 'Schedule for Download';
-    protected static string | UnitEnum | null $navigationGroup = 'Program Schedule';
+    // protected static string | UnitEnum | null $navigationGroup = 'Program Schedule';
+    // protected static ?int $navigationSort = 1;
+    
     public static function form(Schema $schema): Schema
     {
         return DownloadScheduleForm::configure($schema);

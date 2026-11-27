@@ -11,4 +11,9 @@ class MasterRoom extends Model
         'description',
         'is_active',
     ];
+
+    public function freepapers()
+    {
+        return $this->hasMany(SchedulePapper::class);
+    }
 }

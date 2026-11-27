@@ -26,4 +26,9 @@ class SchedulePapper extends Model
     {
         return $this->belongsTo(CategoryPapper::class, 'category_id', 'id');
     }
+
+    public function room(): BelongsTo
+    {
+        return $this->belongsTo(MasterRoom::class, 'room_id', 'id');
+    }
 }

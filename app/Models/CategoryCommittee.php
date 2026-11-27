@@ -14,4 +14,9 @@ class CategoryCommittee extends Model
         'no_urut',
         'is_active'
     ];
+
+    public function committees()
+    {
+        return $this->hasMany(Committee::class);
+    }
 }
