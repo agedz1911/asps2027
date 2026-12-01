@@ -20,9 +20,10 @@ class GuidelineAbstractResource extends Resource
     protected static ?string $model = GuidelineAbstract::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::DocumentText;
+
     // protected static ?string $navigationLabel = 'Category Abstract';
-    // protected static string | UnitEnum | null $navigationGroup = 'Abstracts';
-    
+    protected static string|UnitEnum|null $navigationGroup = 'Pages';
+
     public static function form(Schema $schema): Schema
     {
         return GuidelineAbstractForm::configure($schema);

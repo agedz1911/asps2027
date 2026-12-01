@@ -23,7 +23,7 @@ class RegistrationResource extends Resource
 
     protected static ?string $navigationLabel = 'Registrations';
 
-    // protected static string|UnitEnum|null $navigationGroup = 'Registration';
+    protected static string|UnitEnum|null $navigationGroup = 'Pages';
     // protected static ?string $recordTitleAttribute = 'Registration';
     // protected static ?int $navigationSort = 2;
 

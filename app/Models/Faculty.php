@@ -24,4 +24,16 @@ class Faculty extends Model
         return $this->belongsToMany(CategoryFaculty::class, 'pivot_faculty_category')
             ->withTimestamps();
     }
+
+    public function scheduleSessions(): BelongsToMany
+    {
+        return $this->belongsToMany(ScheduleSession::class, 'pivot_faculty_schedule_sessions')
+            ->withTimestamps();
+    }
+
+    public function schedules(): BelongsToMany
+    {
+        return $this->belongsToMany(Schedule::class, 'pivot_faculty_schedules')
+            ->withTimestamps();
+    }
 }

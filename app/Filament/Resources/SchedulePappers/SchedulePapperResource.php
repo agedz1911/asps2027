@@ -13,13 +13,17 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use UnitEnum;
 
 class SchedulePapperResource extends Resource
 {
     protected static ?string $model = SchedulePapper::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::PresentationChartBar;
+
     protected static ?string $navigationLabel = 'Schedule FreePapers';
+
+    protected static string|UnitEnum|null $navigationGroup = 'Pages';
 
     public static function form(Schema $schema): Schema
     {

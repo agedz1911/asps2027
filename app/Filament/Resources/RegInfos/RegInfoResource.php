@@ -23,7 +23,7 @@ class RegInfoResource extends Resource
 
     protected static ?string $navigationLabel = 'Registration Information';
 
-    // protected static string|UnitEnum|null $navigationGroup = 'Registration';
+    protected static string|UnitEnum|null $navigationGroup = 'Pages';
 
     // protected static ?int $navigationSort = 3;
 

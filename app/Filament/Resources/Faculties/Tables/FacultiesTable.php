@@ -33,6 +33,13 @@ class FacultiesTable
                 TextColumn::make('no_urut')
                     ->numeric()
                     ->sortable(),
+                TextColumn::make('scheduleSessions.title')
+                    ->label('Sessions')
+                    ->searchable()
+                    ->sortable(),
+                TextColumn::make('schedules.topic_title')
+                    ->label('Topics')
+                    ,
                 ToggleColumn::make('is_active'),
                 TextColumn::make('created_at')
                     ->dateTime()

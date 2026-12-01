@@ -20,9 +20,10 @@ class TopicResource extends Resource
     protected static ?string $model = Topic::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::DocumentCheck;
-    // protected static string | UnitEnum | null $navigationGroup = 'Program Schedule';
+
+    protected static string|UnitEnum|null $navigationGroup = 'Section';
     // protected static ?int $navigationSort = 6;
-    
+
     public static function form(Schema $schema): Schema
     {
         return TopicForm::configure($schema);

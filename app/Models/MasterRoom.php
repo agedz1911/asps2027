@@ -16,4 +16,9 @@ class MasterRoom extends Model
     {
         return $this->hasMany(SchedulePapper::class);
     }
+
+    public function scheduleSessions()
+    {
+        return $this->hasMany(ScheduleSession::class, 'room_id');
+    }
 }

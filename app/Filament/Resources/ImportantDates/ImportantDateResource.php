@@ -20,9 +20,10 @@ class ImportantDateResource extends Resource
     protected static ?string $model = ImportantDate::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::CalendarDateRange;
-    // protected static string | UnitEnum | null $navigationGroup = 'Section';
+
+    protected static string|UnitEnum|null $navigationGroup = 'Section';
     // protected static ?int $navigationSort = 2;
-    
+
     public static function form(Schema $schema): Schema
     {
         return ImportantDateForm::configure($schema);

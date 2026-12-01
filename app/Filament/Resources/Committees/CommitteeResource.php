@@ -20,7 +20,8 @@ class CommitteeResource extends Resource
     protected static ?string $model = Committee::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::UserGroup;
-    // protected static string | UnitEnum | null $navigationGroup = 'Organizing Committees';
+
+    protected static string|UnitEnum|null $navigationGroup = 'Pages';
     // protected static ?int $navigationSort = 2;
 
     public static function form(Schema $schema): Schema

@@ -20,7 +20,8 @@ class WelcomeMessageResource extends Resource
     protected static ?string $model = WelcomeMessage::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::ChatBubbleLeftRight;
-    // protected static string | UnitEnum | null $navigationGroup = 'Section';
+
+    protected static string|UnitEnum|null $navigationGroup = 'Pages';
     // protected static ?int $navigationSort = 3;
 
     public static function form(Schema $schema): Schema

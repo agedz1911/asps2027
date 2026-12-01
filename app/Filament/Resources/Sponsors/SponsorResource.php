@@ -20,7 +20,8 @@ class SponsorResource extends Resource
     protected static ?string $model = Sponsor::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::ArrowPath;
-    // protected static string|UnitEnum|null $navigationGroup = 'Sponsors';
+
+    protected static string|UnitEnum|null $navigationGroup = 'Pages';
 
     public static function form(Schema $schema): Schema
     {
