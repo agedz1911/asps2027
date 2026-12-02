@@ -1,18 +1,24 @@
 <!DOCTYPE html>
-<html data-theme="cupcake" lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html data-theme="notasocks" lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 
-        <title>{{ $title ?? config('app.name') }}</title>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <title>{{ $title ?? config('app.name') }}</title>
 
-        @livewireStyles
-    </head>
-    <body>
-        {{ $slot }}
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 
-        @livewireScripts
-    </body>
+    @livewireStyles
+    <script src="https://kit.fontawesome.com/42b626dc7a.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <livewire:header />
+    {{ $slot }}
+    <livewire:footer />
+
+    @livewireScripts
+</body>
+
 </html>

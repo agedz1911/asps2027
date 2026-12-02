@@ -1,0 +1,9 @@
+/* Smooth transition for header scroll effect */
+div[x-data*="scrolled"] {
+    will-change: background-color, box-shadow;
+}
+
+/* Ensure smooth transition of navbar-start color */
+.navbar-start {
+    transition: color 0.3s ease-in-out;
+}

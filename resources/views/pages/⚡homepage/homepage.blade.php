@@ -1,17 +1,23 @@
-<div class="hero bg-base-200 min-h-screen">
+<div class="hero bg-base-300 min-h-screen relative">
   <div class="hero-content flex-col lg:flex-row">
     <img
       alt="Tailwind CSS hero component"
       src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
-      class="max-w-sm rounded-lg shadow-2xl"
-    />
+      class="max-w-sm rounded-lg shadow-2xl" />
     <div>
       <h1 class="text-5xl font-bold">Box Office News!</h1>
       <p class="py-6">
         Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
         quasi. In deleniti eaque aut repudiandae et a id nisi.
       </p>
-      <button class="btn btn-primary">Get Started</button>
+      <button class="btn btn-primary">Get Primary</button>
+      <button class="btn btn-secondary">Get Secondary</button>
+      <button class="btn btn-accent">Get Accent</button>
+      <button class="btn btn-neutral">Get Neutral</button>
+      <button class="btn btn-info">Get Info</button>
+      <button class="btn btn-success">Get Success</button>
+      <button class="btn btn-warning">Get Warning</button>
+      <button class="btn btn-error">Get Error</button>
     </div>
   </div>
 </div>
