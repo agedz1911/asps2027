@@ -1,19 +1,14 @@
 <div
-    class="fixed inset-x-0 top-0 z-50 transition-all duration-300"
+    class="fixed inset-x-0 top-0 z-50 transition-all duration-300 border-b border-secondary/50"
     x-data="{ scrolled: false, updateScroll() { this.scrolled = window.scrollY >= window.innerHeight / 2 } }"
     x-init="updateScroll()"
     @scroll.window="updateScroll()"
     @resize.window="updateScroll()"
-    :class="scrolled ? 'bg-white shadow-lg' : 'bg-transparent lg:shadow-none shadow-sm'">
-    <div class="sm:flex flex-row justify-between items-center hidden bg-primary p-1">
-        <div class="text-xs">
-            <p class="text-white">Welcome to our website!</p>
-        </div>
-        <div class="text-xs">
-            <p class="text-white">Contact us: info@example.com</p>
-        </div>
-    </div>
-    <div class="navbar w-full max-w-7xl mx-auto">
+    :class="scrolled ? 'bg-base-100 shadow-lg' : 'bg-transparent lg:shadow-none shadow-sm'">
+    
+    <x-section.topbar />
+
+    <div class="navbar w-full max-w-7xl mx-auto py-3">
         <div class="navbar-start" :class="scrolled ? 'text-primary' : ''">
             <a class="text-xl font-bold">daisyUI</a>
         </div>
