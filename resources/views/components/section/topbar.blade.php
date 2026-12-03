@@ -1,6 +1,6 @@
-<div class="sm:flex flex-row justify-between items-center hidden bg-base-100/50 p-1 border-b border-secondary/50">
+<div class="sm:flex flex-row justify-between items-center bg-base-100/50 py-2 px-3 border-b border-secondary/50">
 
-    <div class="flex flex-wrap items-center gap-3 sm:gap-3 text-xs">
+    <div class="hidden md:flex flex-wrap items-center gap-3 sm:gap-3 text-xs">
         <span class="flex items-center gap-1.5 text-secondary font-semibold">
             <i class="fa-regular fa-calendar-days text-secondary"></i>
             <span>September 22<sup>nd</sup> - 25<sup>th</sup>, 2027</span>
@@ -12,13 +12,13 @@
         </span>
     </div>
 
-    <div class="flex items-center gap-3 text-xs ml-auto">
+    <div class="flex items-center justify-between gap-3 text-xs ml-auto">
         <button class="hover:text-primary transition-colors flex items-center gap-1.5 cursor-pointer">
             <i class="fa-solid fa-file-lines text-secondary"></i>
             <span>Submit an Abstract</span>
         </button>
-        <span class="text-secondary/25">|</span>
-        <a href="#footer-contact" class="hover:text-primary transition-colors flex items-center gap-1.5">
+        <span class="text-secondary/25 hidden md:block">|</span>
+        <a href="#footer-contact" class="hover:text-primary transition-colors items-center gap-1.5">
             <i class="fa-solid fa-user-doctor text-secondary"></i>
             <span>Register</span>
         </a>

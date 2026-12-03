@@ -1,0 +1,116 @@
+<nav class="hidden md:flex items-center space-x-4">
+    <a href="{{ route('homepage') }}" wire:navigate @if (request()->routeIs('homepage')) aria-current="page" @endif
+        class="{{ request()->routeIs('homepage') ? 'text-primary after:w-full' : 'after:w-0' }} relative py-2 text-sm
+        font-semibold hover:text-secondary transition-all duration-300 hover:-translate-y-0.5 after:content-['']
+        after:absolute after:left-0 after:bottom-0 after:h-0.5 after:bg-primary after:rounded-full after:transition-all
+        after:duration-300 after:ease-out hover:after:w-full">
+        Home
+    </a>
+    <!-- Dropdown Menu dengan Animasi -->
+    <div class="relative group">
+        <button
+            class="flex items-center gap-1.5 py-2 text-sm font-medium  group-hover:text-secondary transition-all duration-300 group-hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-primary after:rounded-full after:transition-all after:duration-300 after:ease-out group-hover:after:w-full">
+            <span>Congress Information</span>
+            <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+        </button>
+
+        <!-- Dropdown Panel -->
+        <div
+            class="absolute left-0 mt-2 w-52 rounded-2xl bg-base-100/70 shadow-xl shadow-base-200/70 border border-base-200 py-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 ease-out">
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Welcome Message
+            </a>
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Organizing Committee
+            </a>
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Faculties
+            </a>
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Important Dates
+            </a>
+        </div>
+    </div>
+
+    <a href="#"
+        class="relative py-2 text-sm font-medium  hover:text-secondary transition-all duration-300 hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-primary after:rounded-full after:transition-all after:duration-300 after:ease-out hover:after:w-full">
+        Scientific Program
+    </a>
+
+    <!-- Item Hover dengan Garis Bawah Meluncur -->
+    <a href="{{ route('faculties') }}" wire:navigate @if (request()->routeIs('faculties')) aria-current="page" @endif
+        class="{{ request()->routeIs('faculties') ? 'text-primary after:w-full' : 'after:w-0' }} relative py-2 text-sm
+        font-medium hover:text-secondary transition-all duration-300 hover:-translate-y-0.5 after:content-['']
+        after:absolute after:left-0 after:bottom-0 after:h-0.5 after:bg-primary after:rounded-full after:transition-all
+        after:duration-300 after:ease-out hover:after:w-full">
+        Registration & Accommodation
+    </a>
+
+    <div class="relative group">
+        <button
+            class="flex items-center gap-1.5 py-2 text-sm font-medium  group-hover:text-secondary transition-all duration-300 group-hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-primary after:rounded-full after:transition-all after:duration-300 after:ease-out group-hover:after:w-full">
+            <span>Abstract</span>
+            <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+        </button>
+
+        <!-- Dropdown Panel -->
+        <div
+            class="absolute left-0 mt-2 w-52 rounded-2xl bg-base-100/70 shadow-xl shadow-base-200/70 border border-base-200 py-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 ease-out">
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Abstract Submission
+            </a>
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Free Paper Presentation Submission
+            </a>
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Free Paper Schedule
+            </a>
+            
+        </div>
+    </div>
+    <a href="#"
+        class="relative py-2 text-sm font-medium  hover:text-secondary transition-all duration-300 hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-primary after:rounded-full after:transition-all after:duration-300 after:ease-out hover:after:w-full">
+        Become a Sponsor
+    </a>
+    <div class="relative group">
+        <button
+            class="flex items-center gap-1.5 py-2 text-sm font-medium  group-hover:text-secondary transition-all duration-300 group-hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-primary after:rounded-full after:transition-all after:duration-300 after:ease-out group-hover:after:w-full">
+            <span>Visiting</span>
+            <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+        </button>
+
+        <!-- Dropdown Panel -->
+        <div
+            class="absolute left-0 mt-2 w-52 rounded-2xl bg-base-100/70 shadow-xl shadow-base-200/70 border border-base-200 py-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 ease-out">
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Venue
+            </a>
+            <a href="#"
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
+                Social Program
+            </a>
+        </div>
+    </div>
+
+    <a href="#" class="btn btn-primary btn-sm">
+        <i class="fas fa-envelope mr-2"></i>
+        Contact
+    </a>
+</nav>

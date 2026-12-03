@@ -1,1 +1,46 @@
-/* Add your CSS here */
+/* Animasi Ombak Horizontal Tanpa Putus */
+@keyframes waveFlow {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes waveFlowReverse {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.animate-wave-slow {
+    animation: waveFlow 14s linear infinite;
+}
+
+.animate-wave-medium {
+    animation: waveFlowReverse 10s linear infinite;
+}
+
+.animate-wave-fast {
+    animation: waveFlow 7s linear infinite;
+}
+
+/* Animasi denyut halus */
+@keyframes softPulse {
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.45;
+        transform: scale(0.92);
+    }
+}
+.animate-soft-pulse {
+    animation: softPulse 2s ease-in-out infinite;
+}
