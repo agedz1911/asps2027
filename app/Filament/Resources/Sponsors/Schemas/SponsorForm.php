@@ -24,6 +24,7 @@ class SponsorForm
                     ->native(false)
                     ->options(\App\Models\CategorySponsor::pluck('name', 'id')),
                 TextInput::make('no_urut')
+                    ->minValue(1)
                     ->numeric(),
                 FileUpload::make('logo')
                     ->label('Images')
@@ -34,7 +35,8 @@ class SponsorForm
                     ->panelLayout('grid')
                     ->image()
                     ->imageEditor()
-                    ->directory('sponsor'),
+                    ->directory('sponsor')
+                    ->disk('public'),
                 Toggle::make('is_active')
                     ->inline()
                     ->default(true),

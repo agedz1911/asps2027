@@ -1,4 +1,4 @@
-<footer id="footer-contact" class="bg-base-300 border-t-2 border-primary mt-auto">
+<footer id="footer-contact" class="bg-base-100 border-t-2 border-primary mt-auto">
     <div class="border-b border-primary/20 ">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="text-center">
@@ -32,48 +32,49 @@
 
             <!-- Quick Links -->
             <div>
-                <h4 class="font-serif font-bold text-accent text-sm uppercase tracking-wider mb-4">Quick Navigation</h4>
+                <h4 class="font-extrabold text-accent text-sm uppercase tracking-widest mb-4">Quick Navigation</h4>
                 <ul class="space-y-2.5 text-sm">
-                    <li><a href="#welcome" class="hover:text-accent transition-colors">Welcome Messages</a></li>
-                    <li><a href="#key-dates" class="hover:text-accent transition-colors">Important Dates & Deadlines</a>
-                    </li>
-                    <li><a href="#program" class="hover:text-accent transition-colors">Scientific Program</a></li>
-                    <li><a href="#speakers" class="hover:text-accent transition-colors">Keynote Speakers</a></li>
-                    <li><a href="#venue" class="hover:text-accent transition-colors">BNDCC Venue & Hotels</a></li>
+                    <li><a class="hover:text-accent transition-colors">Welcome Messages</a></li>
+                    <li><a class="hover:text-accent transition-colors">Faculties</a></li>
+                    <li><a class="hover:text-accent transition-colors">Scientific Program</a></li>
+                    <li><a class="hover:text-accent transition-colo>Registration</a></li>
+                    <li><a  class=" hover:text-accent transition-crs">Submission</a></li>
+                    <li><a class="hover:text-accent transition-colors">Venue</a></li>
                 </ul>
             </div>
 
             <!-- Congress Secretariat -->
             <div>
-                <h4 class="font-serif font-bold text-accent text-sm uppercase tracking-wider mb-4">Congress Secretariat
+                <h4 class="font-extrabold text-accent text-sm uppercase tracking-wider mb-4">Congress Secretariat
                 </h4>
                 <ul class="space-y-3 text-sm text-ivory-muted">
                     <li class="flex items-start gap-2.5">
                         <i class="fa-solid fa-location-dot text-primary mt-1"></i>
-                        <span>ASMIUA 2027 × APSSM Secretariat<br>Kawasan Pariwisata Nusa Dua Lot NW/1, Benoa, Bali
-                            80363</span>
+                        <span>Kompleks Perkantoran
+                            Duta Merlin Blok C/35
+                            Jl. Gajah Mada 3 - 5, Jakarta, Indonesia</span>
                     </li>
                     <li class="flex items-center gap-2.5">
                         <i class="fa-solid fa-envelope text-primary"></i>
-                        <a href="mailto:secretariat@asmiua2027-apssm.org"
-                            class="hover:text-accent">secretariat@asmiua2027-apssm.org</a>
+                        <a href="mailto:asmiua-apssm2027@pharma-pro.com"
+                            class="hover:text-accent">asmiua-apssm2027@pharma-pro.com</a>
                     </li>
                     <li class="flex items-center gap-2.5">
                         <i class="fa-solid fa-phone text-primary"></i>
-                        <span>+62 361 773 5027</span>
+                        <span>+62 21 6386-9502</span>
                     </li>
                 </ul>
             </div>
-
         </div>
 
-        <div
-            class="mt-12 pt-8 border-t border-primary/15 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-ivory-muted/70">
-            <p>MIS - IT Pharma-Pro © {{ now()->year }}</p>
-            <div class="flex gap-5">
-                <a href="#" class="hover:text-accent">Privacy Policy</a>
-                <a href="#" class="hover:text-accent">Terms & Conditions</a>
-            </div>
+    </div>
+    <div class="sm:py-5 py-2 bg-base-300 border-t border-primary/15 ">
+    <div class="w-full max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-secondary/30">
+        <p>MIS - IT Pharma-Pro © {{ now()->year }}</p>
+        <div class="flex gap-5">
+            <a class="hover:text-accent hover:cursor-pointer">Privacy Policy</a>
+            <a class="hover:text-accent hover:cursor-pointer">Terms & Conditions</a>
         </div>
+    </div>    
     </div>
 </footer>

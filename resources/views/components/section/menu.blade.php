@@ -109,7 +109,7 @@
         </div>
     </div>
 
-    <a href="#" class="btn btn-primary btn-sm">
+    <a href="#" class="btn btn-accent btn-sm">
         <i class="fas fa-envelope mr-2"></i>
         Contact
     </a>

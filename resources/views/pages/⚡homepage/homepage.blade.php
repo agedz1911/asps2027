@@ -6,11 +6,10 @@
       <div class="max-w-md">
         <h1 class="text-4xl sm:text-6xl lg:text-[4rem] font-extrabold leading-[1.08] tracking-tight">
           <span class="bg-linear-to-b from-secondary to-accent bg-clip-text text-transparent w-fit text-4xl font-bold">
-            {{ $guidelineAbstract->title }} <br>
-            {{ $guidelineAbstract->description }}
+
           </span>
           <span
-            class="inline-block my-1.5 px-4 py-0.5 text-xs sm:text-sm font-sans font-bold uppercase tracking-[0.25em] bg-linear from-primary via-secondary to-accent text-info rounded-full shadow">
+            class="inline-block my-1.5 px-4 py-0.5 text-xs sm:text-sm font-serif font-bold uppercase tracking-[0.25em] bg-linear from-primary via-secondary to-accent text-info rounded-full shadow">
             In Conjunction With
           </span>
           <span
@@ -33,11 +32,10 @@
     </div>
   </div>
 
+  <livewire:carousel-sponsor />
+
   <section class="sm:pt-12 sm:pb-18 py-14 relative">
-    {{-- <div
-      class="pointer-events-none hidden sm:block absolute -z-10 -top-24 -right-24 w-64 h-64 rounded-full bg-primary/50 blur-3xl">
-    </div>--}}
-    <div class="pointer-events-none  absolute -z-10 -top-24 -left-24 w-64 h-64 rounded-full bg-accent/70 blur-3xl">
+    <div class="pointer-events-none  absolute -z-10 -top-24 -left-24 w-64 h-64 rounded-full bg-accent/20 blur-3xl">
     </div>
     <div id="countdown-section" class="w-full max-w-4xl mx-auto">
       <div class=" overflow-hidden rounded-3xl p-6 sm:p-10">
@@ -55,11 +53,9 @@
               22 - 25 September 2027 | Bali Nusa Dua Convention Center (BNDCC), Bali, Indonesia
             </p>
           </div>
-
-
           <div id="countdown-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 pt-2">
             <div
-              class="group relative rounded-2xl bg-base-100 hover:bg-primary border border-accent hover:border-primary p-4 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-white/30">
+              class="group relative rounded-2xl bg-base-100 hover:bg-accent border border-accent hover:border-primary p-4 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/10">
               <div
                 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-secondary group-hover:text-white transition-colors tabular-nums"
                 id="days">
@@ -75,7 +71,7 @@
             </div>
 
             <div
-              class="group relative rounded-2xl bg-base-100 hover:bg-primary border border-accent hover:border-primary p-4 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-white/30">
+              class="group relative rounded-2xl bg-base-100 hover:bg-accent border border-accent hover:border-primary p-4 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/10">
               <div
                 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-secondary group-hover:text-white transition-colors tabular-nums"
                 id="hours">
@@ -91,7 +87,7 @@
             </div>
 
             <div
-              class="group relative rounded-2xl bg-base-100 hover:bg-primary border border-accent hover:border-primary p-4 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-white/30">
+              class="group relative rounded-2xl bg-base-100 hover:bg-accent border border-accent hover:border-primary p-4 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/10">
               <div
                 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-secondary group-hover:text-white transition-colors tabular-nums"
                 id="minutes">
@@ -121,7 +117,10 @@
               </div>
               <div class="mt-3 h-1 w-10 mx-auto rounded-full bg-primary/50 animate-soft-pulse"></div>
             </div>
+          </div>
 
+          <div class="py-6">
+            <button class="btn btn-accent btn-outline rounded-xl uppercase px-4"><i class="fa-solid fa-edit mr-2"></i> Register Now</button>
           </div>
         </div>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 sm:h-24 overflow-hidden leading-none">
