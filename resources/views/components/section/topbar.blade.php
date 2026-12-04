@@ -5,11 +5,11 @@
             <i class="fa-regular fa-calendar-days text-secondary"></i>
             <span>September 22<sup>nd</sup> - 25<sup>th</sup>, 2027</span>
         </span>
-        <span class="hidden md:inline text-secondary/30">|</span>
+        <!-- <span class="hidden md:inline text-secondary/30">|</span>
         <span class="hidden md:flex items-center gap-1.5 text-secondary font-semibold">
             <i class="fa-solid fa-location-dot text-secondary"></i>
             <span>Bali Nusa Dua Convention Center (BNDCC), Bali</span>
-        </span>
+        </span> -->
     </div>
 
     <div class="flex items-center justify-between gap-3 text-xs ml-auto">
@@ -18,9 +18,9 @@
             <span>Submit an Abstract</span>
         </button>
         <span class="text-secondary/25 hidden md:block">|</span>
-        <a href="#footer-contact" class="hover:text-primary transition-colors items-center gap-1.5">
-            <i class="fa-solid fa-user-doctor text-secondary"></i>
-            <span>Register</span>
+        <a href="mailto:asmiua-apssm2027@pharma-pro.com" class="hover:text-primary transition-colors items-center gap-1.5">
+            <i class="fa-solid fa-envelope text-secondary"></i>
+            <span>asmiua-apssm2027@pharma-pro.com</span>
         </a>
     </div>
 </div>

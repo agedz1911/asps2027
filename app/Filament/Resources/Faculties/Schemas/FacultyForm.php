@@ -35,6 +35,7 @@ class FacultyForm
                     ->panelLayout('grid')
                     ->image()
                     ->imageEditor()
+                    ->disk('public')
                     ->directory('Faculty'),
                 Textarea::make('description')
                     ->columnSpanFull(),

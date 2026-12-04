@@ -104,7 +104,7 @@
             </a>
             <a href="#"
                 class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-secondary/60 hover:pl-5 transition-all duration-200">
-                Social Program
+                About Bali
             </a>
         </div>
     </div>

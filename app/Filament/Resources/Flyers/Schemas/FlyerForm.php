@@ -23,6 +23,7 @@ class FlyerForm
                     ->image()
                     ->imageEditor()
                     ->required()
+                    ->disk('public')
                     ->directory('Flyer'),
                 TextInput::make('title')
                     ->maxLength(255)

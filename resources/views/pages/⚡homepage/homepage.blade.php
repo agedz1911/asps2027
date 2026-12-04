@@ -1,36 +1,99 @@
 <div>
-  <div class="hero min-h-screen"
-    style="background-image: url(https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp);">
-    <div class="hero-overlay bg-gray-900/50"></div>
-    <div class="hero-content text-neutral-content text-center">
-      <div class="max-w-md">
-        <h1 class="text-4xl sm:text-6xl lg:text-[4rem] font-extrabold leading-[1.08] tracking-tight">
-          <span class="bg-linear-to-b from-secondary to-accent bg-clip-text text-transparent w-fit text-4xl font-bold">
+  <section class="hero min-h-screen" style="background-image: url('{{asset('assets/images/background/bg.png')}}');">
+    <div class="hero-overlay bg-base-300/60"></div>
+    <div class="hero-content text-neutral-content">
+      <div class="max-w-7xl flex flex-col items-center justify-between sm:flex-row">
+        <div class="w-full sm:w-1/2 order-2 sm:order-1">
+          <div class="mb-5 flex items-center">
+            <img src="{{asset('assets/images/logo_all.png')}}" alt="Logo" class="w-full">
 
-          </span>
-          <span
-            class="inline-block my-1.5 px-4 py-0.5 text-xs sm:text-sm font-serif font-bold uppercase tracking-[0.25em] bg-linear from-primary via-secondary to-accent text-info rounded-full shadow">
-            In Conjunction With
-          </span>
-          <span
-            class="block text-3xl sm:text-5xl lg:text-[3.25rem] text-transparent bg-base-100 bg-linear from-primary via-secondary to-accent mt-1">
-            21st APSSM
-          </span>
-        </h1>
-        <p class="mb-5">
-          Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
-          quasi. In deleniti eaque aut repudiandae et a id nisi.
-        </p>
-        <button class="btn btn-primary">Get Started</button>
-        <div class="bg-base-100 border border-primary/50 rounded-2xl p-3.5 text-center shadow-lg mt-5">
-          <p class="text-sm text-secondary">
-            Join us for the 50th ASMIUA in conjunction with the 21th APSSM. Stay tuned for updates and important
-            information.
+          </div>
+          <h1 class="text-4xl sm:text-6xl lg:text-[4rem] font-extrabold leading-[1.08] tracking-tight">
+            <span
+              class="bg-linear-to-b from-secondary to-accent bg-clip-text text-transparent w-fit text-4xl font-bold">
+              dvvdfvdfvdv
+            </span>
+          </h1>
+          <p class="mb-5 text-secondary">
+            Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
+            quasi. In deleniti eaque aut repudiandae et a id nisi.
           </p>
+
+          <div
+            class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2.5 px-5 py-2 rounded-full bg-base-100/90 border border-primary/60 shadow-lg shadow-accent/10">
+            <span class="w-2 h-2 rounded-full bg-accent animate-ping"></span>
+            <span class="text-accent font-bold text-xs sm:text-sm tracking-wide">September 22nd – 25th, 2027</span>
+            <span class="text-accent/50">•</span>
+            <span class="text-accent text-xs sm:text-sm font-medium">BNDCC, Nusa Dua, Bali</span>
+          </div>
+        </div>
+        <div class="w-full sm:w-1/2 order-1 sm:order-2 mt-16 sm:mt-0">
+          <livewire:flyer />
         </div>
       </div>
     </div>
-  </div>
+  </section>
+
+  <section class="bg-linear-to-b from-accent to-base-100 px-10 py-10">
+    <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div
+        class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 divide-y sm:divide-y-0 sm:divide-x divide-slate-800/80">
+
+        <div class="flex flex-col md:flex-row items-center justify-center gap-2 group cursor-pointer">
+          <div
+            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
+            <i class="fa-solid fa-microscope text-4xl"></i>
+          </div>
+          <span
+            class="text-[11px] text-center md:text-start font-extrabold tracking-wider text-slate-200 uppercase">cutting-edge<br>science</span>
+        </div>
+
+
+        <div class="flex flex-col items-center md:flex-row justify-center gap-2 group cursor-pointer">
+          <div
+            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
+            <i class="fa-solid fa-gear text-4xl"></i>
+          </div>
+          <span
+            class="text-[11px] font-extrabold text-center md:text-start tracking-wider text-slate-200 uppercase">PRACTICAL<br>INNOVATION</span>
+        </div>
+
+
+        <div class="flex flex-col md:flex-row items-center justify-center gap-2 group cursor-pointer">
+          <div
+            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
+            <i class="fa-solid fa-people-group text-4xl"></i>
+          </div>
+          <span
+            class="text-[11px] text-center md:text-start font-extrabold tracking-wider text-slate-200 uppercase">REGIONAL<br>COLLABORATION</span>
+        </div>
+
+
+        <div class="flex flex-col items-center md:flex-row justify-center gap-2 group cursor-pointer">
+          <div
+            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
+            <i class="fa-solid fa-globe text-4xl"></i>
+          </div>
+          <span
+            class="text-[11px] font-extrabold tracking-wider text-slate-200 uppercase">GLOBAL<br>PERSPECTIVE</span>
+        </div>
+
+        <div
+          class="col-span-2 sm:col-span-1 flex flex-col md:flex-row items-center justify-center gap-2 group cursor-pointer">
+          <div
+            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
+            <i class="fa-solid fa-mountain-sun text-4xl"></i>
+          </div>
+          <span
+            class="text-[11px] text-center md:text-start font-extrabold tracking-wider text-slate-200 uppercase">A
+            UNIQUE<br>DESTINATION</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <x-section.card-menu />
 
   <livewire:carousel-sponsor />
 
@@ -120,7 +183,8 @@
           </div>
 
           <div class="py-6">
-            <button class="btn btn-accent btn-outline rounded-xl uppercase px-4"><i class="fa-solid fa-edit mr-2"></i> Register Now</button>
+            <button class="btn btn-accent btn-outline rounded-xl uppercase px-4"><i class="fa-solid fa-edit mr-2"></i>
+              Register Now</button>
           </div>
         </div>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 sm:h-24 overflow-hidden leading-none">

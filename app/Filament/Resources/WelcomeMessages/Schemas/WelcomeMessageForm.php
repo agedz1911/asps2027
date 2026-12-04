@@ -37,6 +37,7 @@ class WelcomeMessageForm
                     ->panelLayout('grid')
                     ->image()
                     ->imageEditor()
+                    ->disk('public')
                     ->directory('welcomeMessage'),
                 FileUpload::make('image2')
                     ->label('Image 2')
@@ -46,6 +47,7 @@ class WelcomeMessageForm
                     ->panelLayout('grid')
                     ->image()
                     ->imageEditor()
+                    ->disk('public')
                     ->directory('welcomeMessage'),
                     FileUpload::make('image3')
                         ->label('Image 3')
@@ -55,6 +57,7 @@ class WelcomeMessageForm
                         ->panelLayout('grid')
                         ->image()
                         ->imageEditor()
+                        ->disk('public')
                         ->directory('welcomeMessage'),
                 MarkdownEditor::make('description')
                     ->columnSpan('full'),

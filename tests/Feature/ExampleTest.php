@@ -1,9 +1,18 @@
 <?php
 
+use Illuminate\Support\Facades\Blade;
+
 test('the application returns a successful response', function () {
     $response = $this->get('/');
 
     $response->assertStatus(200);
+});
+
+test('homepage centers incomplete rows of menu cards', function () {
+    $html = Blade::render('<x-section.card-menu />');
+
+    expect(substr_count($html, 'flex flex-wrap justify-center gap-5 [&>a]:w-[calc((100%-1.25rem)/2)] lg:[&>a]:w-[calc((100%-3.75rem)/4)]'))
+        ->toBe(4);
 });
 
 test('the header switches logos when scrolled', function () {

@@ -1,4 +1,44 @@
 /* Animasi Ombak Horizontal Tanpa Putus */
+.banner {
+    background-image: url(../images/background/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center top;
+}
+
+.group-rule {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 44px 0 24px;
+}
+
+.group-rule:first-of-type {
+    margin-top: 0;
+}
+
+.group-rule span {
+    /* font-family: var(--display); */
+    font-weight: 700;
+    font-size: clamp(15px, 2.2vw, 18px);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #c3922e;
+    white-space: nowrap;
+}
+
+.group-rule::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, #c3922e, transparent);
+    transition: background 0.35s ease;
+}
+
+.group-rule:hover::after {
+    background: linear-gradient(to right, #c3922e, #c3922e 65%, transparent);
+}
+
 @keyframes waveFlow {
     0% {
         transform: translateX(0);

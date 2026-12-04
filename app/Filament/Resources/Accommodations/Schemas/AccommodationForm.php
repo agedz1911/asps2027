@@ -40,6 +40,7 @@ class AccommodationForm
                     ->panelLayout('grid')
                     ->image()
                     ->imageEditor()
+                    ->disk('public')
                     ->directory('accommodation'),
                 TextInput::make('no_urut')
                     ->numeric(),

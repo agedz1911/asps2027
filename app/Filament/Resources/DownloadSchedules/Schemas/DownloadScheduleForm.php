@@ -18,6 +18,7 @@ class DownloadScheduleForm
                     ->downloadable()
                     ->reorderable()
                     ->preserveFilenames()
+                    ->disk('public')
                     ->directory('DownloadSchedules'),
                 FileUpload::make('schedule')
                     ->disk('public')
@@ -25,6 +26,7 @@ class DownloadScheduleForm
                     ->downloadable()
                     ->reorderable()
                     ->preserveFilenames()
+                    ->disk('public')
                     ->directory('DownloadSchedules'),
             ]);
     }

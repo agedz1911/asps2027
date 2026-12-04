@@ -30,6 +30,7 @@ class CommitteeForm
                     ->panelLayout('grid')
                     ->image()
                     ->imageEditor()
+                    ->disk('public')
                     ->directory('Committee'),
                 TextInput::make('no_urut')
                     ->required()

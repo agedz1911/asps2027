@@ -57,7 +57,7 @@
         </li>
         <li>
             <a
-                class="justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Social Program
+                class="justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">About Bali
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
