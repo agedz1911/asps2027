@@ -6,17 +6,24 @@
         <div class="w-full sm:w-1/2 order-2 sm:order-1">
           <div class="mb-5 flex items-center">
             <img src="{{asset('assets/images/logo_all.png')}}" alt="Logo" class="w-full">
-
           </div>
-          <h1 class="text-4xl sm:text-6xl lg:text-[4rem] font-extrabold leading-[1.08] tracking-tight">
+          <h1 class="">
             <span
-              class="bg-linear-to-b from-secondary to-accent bg-clip-text text-transparent w-fit text-4xl font-bold">
-              dvvdfvdfvdv
+              class="bg-linear-to-b from-secondary to-accent bg-clip-text text-transparent w-fit text-2xl sm:text-4xl font-bold">
+              The 50th Annual Scientific Meeting of
+              Indonesian Urological Association (ASMIUA 2027)
             </span>
           </h1>
-          <p class="mb-5 text-secondary">
-            Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
-            quasi. In deleniti eaque aut repudiandae et a id nisi.
+          <p class="text-lg my-1 text-secondary">in conjunction with</p>
+          <h1 class="">
+            <span
+              class="bg-linear-to-b from-secondary to-accent bg-clip-text text-transparent w-fit text-lg sm:text-2xl font-bold">
+              21st Biennal Meeting of the
+              Asia Pacific Society for Sexual Medicine (APSSM)
+            </span>
+          </h1>
+          <p class="my-5 text-secondary">
+            "Theme Congress"
           </p>
 
           <div
@@ -37,56 +44,34 @@
   <section class="bg-linear-to-b from-accent to-base-100 px-10 py-10">
     <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
       <div
-        class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 divide-y sm:divide-y-0 sm:divide-x divide-slate-800/80">
+        class="grid grid-cols-2 md:grid-cols-4 gap-6 divide-y md:divide-y-0 md:divide-x divide-accent/80 ">
 
-        <div class="flex flex-col md:flex-row items-center justify-center gap-2 group cursor-pointer">
-          <div
-            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
-            <i class="fa-solid fa-microscope text-4xl"></i>
-          </div>
-          <span
-            class="text-[11px] text-center md:text-start font-extrabold tracking-wider text-slate-200 uppercase">cutting-edge<br>science</span>
+        <div class="flex flex-col items-center justify-center gap-2 group cursor-pointer opacity-0 animate-fade-up animation-delay-100">
+          <h2 class="card-title text-primary text-2xl">
+            <span data-target="150">0+</span>
+          </h2>
+          <p class="">Speakers</p>
         </div>
 
-
-        <div class="flex flex-col items-center md:flex-row justify-center gap-2 group cursor-pointer">
-          <div
-            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
-            <i class="fa-solid fa-gear text-4xl"></i>
-          </div>
-          <span
-            class="text-[11px] font-extrabold text-center md:text-start tracking-wider text-slate-200 uppercase">PRACTICAL<br>INNOVATION</span>
+        <div class="flex flex-col items-center justify-center gap-2 group cursor-pointer opacity-0 animate-fade-up animation-delay-200">
+          <h2 class="card-title text-primary text-2xl">
+            <span data-target="4">0+</span>
+          </h2>
+          <p class="">Congress days</p>
         </div>
 
-
-        <div class="flex flex-col md:flex-row items-center justify-center gap-2 group cursor-pointer">
-          <div
-            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
-            <i class="fa-solid fa-people-group text-4xl"></i>
-          </div>
-          <span
-            class="text-[11px] text-center md:text-start font-extrabold tracking-wider text-slate-200 uppercase">REGIONAL<br>COLLABORATION</span>
+        <div class="flex flex-col items-center justify-center gap-2 group cursor-pointer opacity-0 animate-fade-up animation-delay-300">
+          <h2 class="card-title text-primary text-2xl">
+            <span data-target="10">0+</span>
+          </h2>
+          <p class="">Workshop & Live Surgeries</p>
         </div>
 
-
-        <div class="flex flex-col items-center md:flex-row justify-center gap-2 group cursor-pointer">
-          <div
-            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
-            <i class="fa-solid fa-globe text-4xl"></i>
-          </div>
-          <span
-            class="text-[11px] font-extrabold tracking-wider text-slate-200 uppercase">GLOBAL<br>PERSPECTIVE</span>
-        </div>
-
-        <div
-          class="col-span-2 sm:col-span-1 flex flex-col md:flex-row items-center justify-center gap-2 group cursor-pointer">
-          <div
-            class="w-16 h-16 rounded-full border border-slate-700 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-400/10 transition-all">
-            <i class="fa-solid fa-mountain-sun text-4xl"></i>
-          </div>
-          <span
-            class="text-[11px] text-center md:text-start font-extrabold tracking-wider text-slate-200 uppercase">A
-            UNIQUE<br>DESTINATION</span>
+        <div class="flex flex-col items-center justify-center gap-2 group cursor-pointer opacity-0 animate-fade-up animation-delay-400">
+          <h2 class="card-title text-primary text-2xl">
+            <span data-target="50">0+</span>
+          </h2>
+          <p class="">Parallel sessions</p>
         </div>
 
       </div>

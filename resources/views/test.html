@@ -3,175 +3,158 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Group Rule Section Header & Cards</title>
+  <title>Page Header with Video Background & Breadcrumbs</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --display: 'Plus Jakarta Sans', sans-serif;
-      --navy: #0f172a;
-      --accent: #0d9488;
-      --line: #cbd5e1;
-    }
-
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
     }
 
-    /* Gaya .group-rule dengan garis horizontal memanjang di kanan */
-    .group-rule {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      margin: 44px 0 24px;
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
-    .group-rule:first-of-type {
-      margin-top: 0;
+    .animate-fade-up {
+      animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
-    .group-rule span {
-      font-family: var(--display);
-      font-weight: 700;
-      font-size: clamp(17px, 2.2vw, 21px);
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--navy);
-      white-space: nowrap;
+    .animation-delay-100 {
+      animation-delay: 0.1s;
     }
 
-    .group-rule::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(to right, var(--line), transparent);
-      transition: background 0.35s ease;
-    }
-
-    .group-rule:hover::after {
-      background: linear-gradient(to right, var(--accent), var(--line) 65%, transparent);
+    .animation-delay-200 {
+      animation-delay: 0.2s;
     }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
-  <section class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-7xl mx-auto">
+  <!-- PAGE HEADER DENGAN VIDEO BACKGROUND & BREADCRUMBS -->
+  <section class="relative w-full min-h-[340px] sm:min-h-[400px] lg:min-h-[440px] flex items-center overflow-hidden bg-slate-900 pt-24 pb-20 sm:pt-28 sm:pb-24">
 
-      <!-- GROUP 1: ABOUT THE CONGRESS -->
-      <div class="group-rule">
-        <span>About the congress</span>
-      </div>
+    <!-- 1. VIDEO BACKGROUND -->
+    <video
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=80"
+      class="absolute inset-0 w-full h-full object-cover scale-105"
+    >
+      <!-- Ganti URL src di bawah dengan file video lokal Anda (misal: assets/video/congress-banner.mp4) -->
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-audience-at-a-conference-watching-a-presentation-43568-large.mp4" type="video/mp4" />
+    </video>
 
-      <div class="mb-10 max-w-2xl">
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-          Everything you need, <span class="text-teal-600">in one place</span>
-        </h2>
-        <p class="mt-2 text-slate-600 text-sm sm:text-base">
-          Informasi utama, jadwal ilmiah, dan akses registrasi peserta dalam satu tampilan terstruktur.
-        </p>
-      </div>
+    <!-- 2. OVERLAY GRADASI GELAP & TEAL AGAR TEKS KONTRAS -->
+    <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/80 to-teal-950/75"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-slate-950/40"></div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Card 1 -->
-        <a href="#program" class="group relative overflow-hidden rounded-2xl bg-white p-6 sm:p-7 border border-slate-200/80 shadow-xs hover:shadow-lg hover:border-teal-300 transition-all duration-300 hover:-translate-y-1">
-          <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center mb-5 group-hover:bg-teal-600 group-hover:text-white transition-colors duration-300">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-            </svg>
+    <!-- Cahaya Aksen Halus -->
+    <div class="pointer-events-none absolute -top-20 right-10 w-80 h-80 rounded-full bg-teal-500/20 blur-3xl"></div>
+
+    <!-- 3. KONTEN UTAMA (BREADCRUMBS + JUDUL PAGE) -->
+    <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-5">
+
+        <!-- BREADCRUMBS -->
+        <nav aria-label="Breadcrumb" class="opacity-0 animate-fade-up">
+          <ol class="inline-flex flex-wrap items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs sm:text-sm text-slate-200">
+            
+            <!-- Item 1: Home -->
+            <li>
+              <a href="index.html" class="inline-flex items-center gap-1.5 text-slate-200 hover:text-teal-300 transition-colors">
+                <svg class="w-3.5 h-3.5 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                </svg>
+                <span>Home</span>
+              </a>
+            </li>
+
+            <!-- Separator -->
+            <li class="text-slate-400 select-none">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </li>
+
+            <!-- Item 2: Kategori / Parent Page -->
+            <li>
+              <a href="#program" class="relative text-slate-200 hover:text-teal-300 transition-colors after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-[1.5px] after:w-0 after:bg-teal-300 after:transition-all after:duration-300 hover:after:w-full">
+                Program
+              </a>
+            </li>
+
+            <!-- Separator -->
+            <li class="text-slate-400 select-none">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </li>
+
+            <!-- Item 3: Halaman Aktif -->
+            <li class="font-semibold text-teal-300" aria-current="page">
+              Scientific Program
+            </li>
+
+          </ol>
+        </nav>
+
+        <!-- JUDUL HALAMAN (PAGE TITLE) -->
+        <div class="space-y-3 opacity-0 animate-fade-up animation-delay-100">
+          <div class="flex items-center gap-3">
+            <span class="h-1 w-10 rounded-full bg-gradient-to-r from-teal-400 to-emerald-400"></span>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-teal-300">
+              Congress 2027
+            </span>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 group-hover:text-teal-700 transition-colors">
-            Scientific Program
-          </h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-            Jadwal sesi ilmiah, simposium, dan workshop klinis dengan pembaruan pembicara.
-          </p>
-          <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-600">
-            Lihat detail
-            <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </span>
-          <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-teal-600 group-hover:w-full transition-all duration-300"></span>
-        </a>
 
-        <!-- Card 2 -->
-        <a href="#register" class="group relative overflow-hidden rounded-2xl bg-white p-6 sm:p-7 border border-slate-200/80 shadow-xs hover:shadow-lg hover:border-teal-300 transition-all duration-300 hover:-translate-y-1">
-          <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center mb-5 group-hover:bg-teal-600 group-hover:text-white transition-colors duration-300">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-            </svg>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            Scientific Program & Schedule
+          </h1>
+
+          <p class="text-slate-200/90 text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl">
+            Rangkaian sesi pleno, simposium internasional, dan workshop klinis yang dirancang untuk memperbarui wawasan dan kolaborasi keilmuan.
+          </p>
+        </div>
+
+        <!-- INFO META RINGKAS (OPSIONAL) -->
+        <div class="pt-1 flex flex-wrap items-center gap-4 sm:gap-6 text-xs sm:text-sm text-slate-300 opacity-0 animate-fade-up animation-delay-200">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>15 – 18 Agustus 2027</span>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 group-hover:text-teal-700 transition-colors">
-            Registration & Fees
-          </h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-            Informasi biaya registrasi per kategori peserta, periode early bird, dan tata cara daftar.
-          </p>
-          <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-600">
-            Daftar sekarang
-            <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </span>
-          <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-teal-600 group-hover:w-full transition-all duration-300"></span>
-        </a>
-
-        <!-- Card 3 -->
-        <a href="#venue" class="group relative overflow-hidden rounded-2xl bg-white p-6 sm:p-7 border border-slate-200/80 shadow-xs hover:shadow-lg hover:border-teal-300 transition-all duration-300 hover:-translate-y-1">
-          <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center mb-5 group-hover:bg-teal-600 group-hover:text-white transition-colors duration-300">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-            </svg>
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+            <span>Main Convention Hall</span>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 group-hover:text-teal-700 transition-colors">
-            Venue & Accommodation
-          </h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-            Lokasi konvensi utama, hotel mitra terdekat, serta panduan akses perjalanan peserta.
-          </p>
-          <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-600">
-            Lihat lokasi
-            <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </span>
-          <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-teal-600 group-hover:w-full transition-all duration-300"></span>
-        </a>
+        </div>
+
       </div>
-
-      <!-- GROUP 2: PARTICIPATION & SUBMISSION (Contoh penggunaan berulang) -->
-      <div class="group-rule">
-        <span>Participation & submission</span>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <a href="#abstract" class="group relative overflow-hidden rounded-2xl bg-white p-6 sm:p-7 border border-slate-200/80 shadow-xs hover:shadow-lg hover:border-teal-300 transition-all duration-300 hover:-translate-y-1">
-          <h3 class="text-lg font-bold text-slate-900 group-hover:text-teal-700 transition-colors">
-            Abstract & Paper Guidelines
-          </h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-            Ketentuan penulisan abstrak, batas waktu pengiriman, dan format presentasi ilmiah.
-          </p>
-          <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-600">
-            Panduan abstrak
-            <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </span>
-          <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-teal-600 group-hover:w-full transition-all duration-300"></span>
-        </a>
-
-        <a href="#sponsorship" class="group relative overflow-hidden rounded-2xl bg-white p-6 sm:p-7 border border-slate-200/80 shadow-xs hover:shadow-lg hover:border-teal-300 transition-all duration-300 hover:-translate-y-1">
-          <h3 class="text-lg font-bold text-slate-900 group-hover:text-teal-700 transition-colors">
-            Exhibition & Sponsorship
-          </h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-            Peluang eksibisi produk, booth pameran, dan dukungan kemitraan resmi kongres.
-          </p>
-          <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-600">
-            Info kemitraan
-            <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </span>
-          <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-teal-600 group-hover:w-full transition-all duration-300"></span>
-        </a>
-      </div>
-
     </div>
+
+    <!-- 4. WAVE DIVIDER DI BAGIAN BAWAH -->
+    <div class="pointer-events-none absolute inset-x-0 bottom-0 leading-none overflow-hidden">
+      <svg class="relative block w-full h-10 sm:h-14 text-slate-50" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M0,40 C300,110 900,-10 1200,50 L1200,120 L0,120 Z" fill="currentColor"></path>
+      </svg>
+    </div>
+
   </section>
+
+  <!-- CONTOH AREA KONTEN DI BAWAH PAGE HEADER -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="rounded-2xl bg-white border border-slate-200/80 p-8 text-slate-500 text-sm">
+      Konten halaman dimulai di sini, menyatu langsung dengan lengkungan wave dari video header di atas.
+    </div>
+  </main>
 
 </body>
 </html>

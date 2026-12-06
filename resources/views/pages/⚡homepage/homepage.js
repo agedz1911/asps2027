@@ -1,3 +1,50 @@
+const counters = $wire.$el.querySelectorAll("span[data-target]");
+const animationFrames = new Set();
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return;
+
+        counterObserver.unobserve(target);
+        const value = Number(target.dataset.target);
+
+        if (!Number.isFinite(value) || value < 0 || !Number.isInteger(value)) {
+            console.error("Invalid count-up target:", target.dataset.target);
+            return;
+        }
+
+        if (reducedMotion.matches) {
+            target.textContent = `${value} +`;
+            return;
+        }
+
+        let start;
+        const animate = (time) => {
+            if (start === undefined) start = time;
+            const progress = Math.min((time - start) / 1500, 1);
+            target.textContent = `${Math.floor(value * progress)} +`;
+
+            if (progress < 1) {
+                const frame = requestAnimationFrame((nextTime) => {
+                    animationFrames.delete(frame);
+                    animate(nextTime);
+                });
+                animationFrames.add(frame);
+            }
+        };
+
+        animate(performance.now());
+    });
+});
+
+counters.forEach((counter) => counterObserver.observe(counter));
+
+document.addEventListener("livewire:navigating", () => {
+    counterObserver.disconnect();
+    animationFrames.forEach((frame) => cancelAnimationFrame(frame));
+}, { once: true });
+
 const targetDate = new Date("2027-08-15T08:00:00+07:00").getTime();
 
 const daysEl = document.getElementById("days");
