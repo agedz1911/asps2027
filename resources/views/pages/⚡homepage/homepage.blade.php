@@ -7,32 +7,58 @@
           <div class="mb-5 flex items-center">
             <img src="{{asset('assets/images/logo_all.png')}}" alt="Logo" class="w-full">
           </div>
-          <h1 class="">
+          <h1 class="text-center md:text-start">
             <span
               class="bg-linear-to-b from-secondary to-accent bg-clip-text text-transparent w-fit text-2xl sm:text-4xl font-bold">
               The 50th Annual Scientific Meeting of
               Indonesian Urological Association (ASMIUA 2027)
             </span>
           </h1>
-          <p class="text-lg my-1 text-secondary">in conjunction with</p>
-          <h1 class="">
+          <p class="text-lg text-center md:text-start italic tracking-wider my-1 text-secondary">in conjunction with</p>
+          <h1 class="text-center md:text-start">
             <span
               class="bg-linear-to-b from-secondary to-accent bg-clip-text text-transparent w-fit text-lg sm:text-2xl font-bold">
               21st Biennal Meeting of the
               Asia Pacific Society for Sexual Medicine (APSSM)
             </span>
           </h1>
-          <p class="my-5 text-secondary">
+          <!-- <p class="my-5 text-secondary">
             "Theme Congress"
-          </p>
-
-          <div
-            class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2.5 px-5 py-2 rounded-full bg-base-100/90 border border-primary/60 shadow-lg shadow-accent/10">
-            <span class="w-2 h-2 rounded-full bg-accent animate-ping"></span>
-            <span class="text-accent font-bold text-xs sm:text-sm tracking-wide">September 22nd – 25th, 2027</span>
-            <span class="text-accent/50">•</span>
-            <span class="text-accent text-xs sm:text-sm font-medium">BNDCC, Nusa Dua, Bali</span>
+          </p> -->
+          <div class="card shadow-lg shadow-accent/10 ">
+            <div class="card-body text-secondary">
+              <div class="inline-flex flex-wrap items-center mb-2 gap-3">
+                <div class="flex items-center gap-1.5">
+                  <i class="fa fa-calendar-o text-3xl"></i>
+                  <div class="flex-1 min-w-0 ms-4">
+                    <p class="text-sm font-medium  truncate">
+                      Thursday to Sunday
+                    </p>
+                    <p class="text-sm truncate">
+                      22 - 25 September, 2027
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <i class="fa fa-map-marker text-3xl"></i>
+                  <div class="flex-1 min-w-0 ms-4">
+                    <p class="text-sm font-medium  truncate">
+                      Bali Nusa Dua Convention Center
+                    </p>
+                    <p class="text-sm truncate">
+                      Bali, Indonesia
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
+
+          <!-- <button
+            class="btn btn-outline btn-primary rounded-2xl my-2">
+            <span class="w-2 h-2 rounded-full bg-accent animate-ping"></span>
+            <span class="">Register</span>
+          </button> -->
         </div>
         <div class="w-full sm:w-1/2 order-1 sm:order-2 mt-16 sm:mt-0">
           <livewire:flyer />

@@ -13,7 +13,7 @@
     </div>
 
     <div class="flex items-center justify-between gap-3 text-xs ml-auto">
-        <button class="hover:text-primary transition-colors flex items-center gap-1.5 cursor-pointer">
+        <button class="hover:text-primary transition-colors hidden md:flex items-center gap-1.5 cursor-pointer">
             <i class="fa-solid fa-file-lines text-secondary"></i>
             <span>Submit an Abstract</span>
         </button>

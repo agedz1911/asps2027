@@ -26,8 +26,10 @@
             <div class="drawer-side">
                 <label for="my-drawer-5" aria-label="close sidebar" class="drawer-overlay"></label>
                 <ul class="menu bg-base-200 min-h-full w-80 p-4">
+                    <img src="{{ asset('assets/images/logo-light.png') }}" alt="Logo" class="w-full" x-show="!scrolled">
+                    <img src="{{ asset('assets/images/logo-dark.png') }}" alt="Logo" class="w-full" x-show="scrolled"
+                        style="display: none">
                     <x-section.menu-mobile />
-                    
                 </ul>
             </div>
         </div>

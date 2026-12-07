@@ -3,4 +3,9 @@
 use Illuminate\Support\Facades\Route;
 
 Route::livewire('/', 'pages::homepage')->name('homepage');
+Route::livewire('/welcome-message', 'pages::welcome-message')->name('welcome-message');
 Route::livewire('/faculties', 'pages::faculties')->name('faculties');
+Route::livewire('/committee', 'pages::committee')->name('committee');
+Route::livewire('/important-dates', 'pages::important-dates')->name('important-dates');
+Route::livewire('/registration-accommodation', 'pages::registration')->name('reg&acc');
+Route::livewire('/program-at-glance', 'pages::at-glance')->name('at-glance');

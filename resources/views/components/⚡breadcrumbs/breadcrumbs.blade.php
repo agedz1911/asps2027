@@ -20,7 +20,7 @@
     <div class="pointer-events-none absolute -top-20 right-10 w-80 h-80 rounded-full bg-base-300/20 blur-3xl"></div>
 
     <!-- 3. KONTEN UTAMA (BREADCRUMBS + JUDUL PAGE) -->
-    <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
       <div class="max-w-3xl space-y-5">
 
         <!-- BREADCRUMBS -->
@@ -28,16 +28,14 @@
           <ul>
             <li>
               <a href="{{ route('homepage') }}" class="inline-flex items-center gap-1.5 text-slate-200 hover:text-accent transition-colors">
-                <svg class="w-3.5 h-3.5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
-                </svg>
+                <i class="fa-regular fa-home w-3.5 h-3.5 text-accent"></i>
                 <span>Home</span>
               </a>
             </li>
 
             @foreach ($items as $item)
               <li>
-                <a href="{{ $item['url'] }}" class="text-slate-200 hover:text-accent transition-colors">{{ $item['label'] }}</a>
+                <a href="{{ $item['url'] }}" class="hover:text-accent transition-colors">{{ $item['label'] }}</a>
               </li>
             @endforeach
 
