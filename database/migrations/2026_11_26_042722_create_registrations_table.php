@@ -23,6 +23,7 @@ return new class extends Migration
             $table->unsignedBigInteger('onsite_reg')->nullable();
             $table->date('date_onsite')->nullable();
             $table->text('description')->nullable();
+            $table->string('url')->nullable();
             $table->boolean('is_Active')->nullable();
             $table->timestamps();
         });

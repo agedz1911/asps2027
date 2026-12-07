@@ -39,24 +39,6 @@
     background: linear-gradient(to right, #c3922e, #c3922e 65%, transparent);
 }
 
-@keyframes waveFlow {
-    0% {
-        transform: translateX(0);
-    }
-    100% {
-        transform: translateX(-50%);
-    }
-}
-
-@keyframes waveFlowReverse {
-    0% {
-        transform: translateX(-50%);
-    }
-    100% {
-        transform: translateX(0);
-    }
-}
-
 .animate-wave-slow {
     animation: waveFlow 14s linear infinite;
 }

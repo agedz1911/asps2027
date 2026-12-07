@@ -180,7 +180,7 @@
               class="group relative rounded-2xl bg-linear-to-t from-accent to-primary text-white p-4 sm:p-6 shadow-md shadow-white/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/30">
               <div class="pointer-events-none absolute inset-x-0 bottom-0 h-10 opacity-25 overflow-hidden">
                 <svg class="w-[200%] h-full animate-wave-fast" viewBox="0 0 1200 120" preserveAspectRatio="none">
-                  <path d="M0,40 C150,90 350,0 600,40 C850,80 1050,0 1200,40 L1200,120 L0,120 Z" fill="#ffffff"></path>
+                  <path d="M0,40 C150,80 450,0 600,40 C750,80 1050,0 1200,40 L1200,120 L0,120 Z" fill="#ffffff"></path>
                 </svg>
               </div>
               <div class="text-3xl sm:text-5xl font-extrabold tracking-tight tabular-nums" id="seconds">
@@ -200,19 +200,19 @@
         </div>
         <div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 sm:h-24 overflow-hidden leading-none">
 
-          <svg class="absolute bottom-0 left-0 w-full h-full animate-wave-slow text-primary/15" viewBox="0 0 1200 120"
+          <svg class="absolute bottom-0 left-0 w-[200%] h-full animate-wave-slow text-primary/15" viewBox="0 0 1200 120"
             preserveAspectRatio="none">
-            <path d="M0,30 C150,90 350,0 600,30 C850,60 1050,0 1200,30 L1200,120 L0,120 Z" fill="currentColor"></path>
+            <path d="M0,30 C150,80 450,-20 600,30 C750,80 1050,-20 1200,30 L1200,120 L0,120 Z" fill="currentColor"></path>
           </svg>
 
-          <svg class="absolute bottom-0 left-0 w-full h-4/5 animate-wave-medium text-secondary/20"
+          <svg class="absolute bottom-0 left-0 w-[200%] h-4/5 animate-wave-medium text-secondary/20"
             viewBox="0 0 1200 120" preserveAspectRatio="none">
-            <path d="M0,50 C200,10 400,90 600,50 C800,10 1000,90 1200,50 L1200,120 L0,120 Z" fill="currentColor"></path>
+            <path d="M0,50 C150,0 450,100 600,50 C750,0 1050,100 1200,50 L1200,120 L0,120 Z" fill="currentColor"></path>
           </svg>
 
-          <svg class="absolute bottom-0 left-0 w-full h-3/5 animate-wave-fast text-primary/20" viewBox="0 0 1200 120"
+          <svg class="absolute bottom-0 left-0 w-[200%] h-3/5 animate-wave-fast text-primary/20" viewBox="0 0 1200 120"
             preserveAspectRatio="none">
-            <path d="M0,45 C180,85 420,15 600,45 C780,75 1020,15 1200,45 L1200,120 L0,120 Z" fill="currentColor"></path>
+            <path d="M0,45 C150,85 450,5 600,45 C750,85 1050,5 1200,45 L1200,120 L0,120 Z" fill="currentColor"></path>
           </svg>
 
         </div>

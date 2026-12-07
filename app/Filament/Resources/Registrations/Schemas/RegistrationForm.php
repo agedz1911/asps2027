@@ -17,9 +17,9 @@ class RegistrationForm
         return $schema
             ->components([
                 Select::make('category_id')
-                    ->options(fn () => CategoryReg::query()
+                    ->options(fn() => CategoryReg::query()
                         ->get(['id', 'category_registration', 'wilayah_registration'])
-                        ->mapWithKeys(fn (CategoryReg $category): array => [
+                        ->mapWithKeys(fn(CategoryReg $category): array => [
                             $category->id => "{$category->category_registration} - {$category->wilayah_registration}",
                         ]))
                     ->required(),
@@ -38,6 +38,7 @@ class RegistrationForm
                     ->numeric(),
                 DatePicker::make('date_onsite')
                     ->native(false),
+                TextInput::make('url'),
                 Toggle::make('is_Active')
                     ->default(true),
                 MarkdownEditor::make('description')

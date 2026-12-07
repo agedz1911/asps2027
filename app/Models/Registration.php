@@ -20,6 +20,7 @@ class Registration extends Model
         'date_onsite',
         'subtitle',
         'description',
+        'url',
     ];
 
     public function catReg()

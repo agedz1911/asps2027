@@ -67,7 +67,7 @@
     <!-- 4. WAVE DIVIDER DI BAGIAN BAWAH -->
     <div class="pointer-events-none absolute inset-x-0 bottom-0 leading-none overflow-hidden">
       <svg class="relative block w-full h-10 sm:h-14" viewBox="0 0 1200 120" preserveAspectRatio="none">
-        <path d="M0,40 C300,110 900,-10 1200,50 L1200,120 L0,120 Z" fill=""></path>
+        <path d="M0,40 C300,110 900,-10 1200,50 L1200,120 L0,120 Z" fill="#191410"></path>
       </svg>
     </div>
 

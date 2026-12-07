@@ -9,3 +9,4 @@ Route::livewire('/committee', 'pages::committee')->name('committee');
 Route::livewire('/important-dates', 'pages::important-dates')->name('important-dates');
 Route::livewire('/registration-accommodation', 'pages::registration')->name('reg&acc');
 Route::livewire('/program-at-glance', 'pages::at-glance')->name('at-glance');
+Route::livewire('/submission-abstract', 'pages::submission-abstract')->name('submission-abstract');

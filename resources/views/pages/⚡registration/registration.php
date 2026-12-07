@@ -1,19 +1,25 @@
 <?php
 
 use App\Models\CategoryReg;
-use App\Models\Registration;
+use App\Models\RegInfo;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
 new #[Title('Registration - ASMIUA 2027 x APSSM')]
 class extends Component
 {
-    public $registrations=[];
-    public $categories=[];
-
-    public function mount()
+    public function render()
     {
-        $this->registrations = Registration::with('catReg')->where('is_active', true)->get();
-        $this->categories = CategoryReg::all();
+        $regInfos = RegInfo::where('is_active', true)->get();
+        $regions = CategoryReg::query()
+            ->where('is_active', true)
+            ->with(['registrations' => fn ($query) => $query->where('is_Active', true)->orderBy('id')])
+            ->orderBy('wilayah_registration')
+            ->orderBy('category_registration')
+            ->orderBy('id')
+            ->get()
+            ->groupBy('wilayah_registration');
+
+        return view('pages.⚡registration.registration', compact('regInfos', 'regions'));
     }
 };
