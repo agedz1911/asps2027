@@ -1,6 +1,6 @@
 <div>
     <livewire:breadcrumbs title="Abstract Submission" category="Abstract" />
-    <section class="py-16 sm:py-24 bg-base-300 md:-mt-20">
+    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="w-full mb-6 gap-2 ">
                 @foreach ($guidelineAbstracts as $abstract)

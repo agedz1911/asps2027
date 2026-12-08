@@ -2,76 +2,76 @@
     <ul class="flex flex-col gap-1.5">
         <li>
             <a href="{{ route('homepage') }}" wire:navigate
-                class="{{ request()->routeIs('homepage') ? 'text-primary' : '' }} justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Home
+                class="{{ request()->routeIs('homepage') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Home
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a href="{{ route('welcome-message') }}"
-                class="{{ request()->routeIs('welcome-message') ? 'text-primary' : '' }} justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Welcome
+                class="{{ request()->routeIs('welcome-message') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Welcome
                 Message
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a href="{{ route('committee') }}" wire:navigate
-                class="{{ request()->routeIs('committee') ? 'text-primary' : '' }} justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Organizing
+                class="{{ request()->routeIs('committee') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Organizing
                 Committee
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a href="{{ route('faculties') }}" wire:navigate
-                class="{{ request()->routeIs('faculties') ? 'text-primary' : '' }} justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Faculties
+                class="{{ request()->routeIs('faculties') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Faculties
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a href="{{ route('important-dates') }}" wire:navigate
-                class="{{ request()->routeIs('important-dates') ? 'text-primary' : '' }} justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Important
+                class="{{ request()->routeIs('important-dates') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Important
                 Dates
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a href="{{ route('reg&acc') }}" wire:navigate
-                class="{{ request()->routeIs('reg&acc') ? 'text-primary' : '' }} justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Registration
+                class="{{ request()->routeIs('reg&acc') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Registration
                 & Accommodation
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a href="{{ route('at-glance') }}" wire:navigate
-                class="{{ request()->routeIs('at-glance') ? 'text-primary' : '' }} justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Scientific
+                class="{{ request()->routeIs('at-glance') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Scientific
                 Program
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a href="{{ route('submission-abstract') }}" wire:navigate
-                class="{{ request()->routeIs('submission-abstract') ? 'text-primary' : '' }} justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Abstract
+                class="{{ request()->routeIs('submission-abstract') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Abstract
                 Submission
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a
-                class="justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Free
+                class="justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Free
                 Paper Presentation Submission
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a
-                class="justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Free
+                class="justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Free
                 Paper Schedule
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a
-                class="justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Become
+                class="justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Become
                 a Sponsor
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a
-                class="justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Venue
+                class="justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Venue
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a
-                class="justify-between hover:text-primary after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-primary hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">About
+                class="justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">About
                 Bali
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>

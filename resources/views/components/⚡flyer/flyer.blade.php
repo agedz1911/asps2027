@@ -53,6 +53,8 @@
         </dialog>
     </div>
     @else
-    <img src="{{asset('assets/images/banner.png')}}" class="w-full rounded-xl" alt="Banner">
+    <div class="max-w-md mx-auto px-4 py-8">
+        <img src="{{asset('assets/images/banner.png')}}" class="w-full " alt="Banner">
+    </div>
     @endif
 </div>

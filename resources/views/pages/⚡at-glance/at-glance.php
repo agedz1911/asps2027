@@ -10,10 +10,9 @@ new #[Title('Program at Glance - ASMIUA 2027 x APSSM')]
 class extends Component
 {
     private const DAYS = [
-        '2027-09-22' => '22 September',
-        '2027-09-23' => '23 September',
-        '2027-09-24' => '24 September',
-        '2027-09-25' => '25 September',
+        '2027-10-13' => '13 October',
+        '2027-10-15' => '15 October',
+        '2027-10-16' => '16 October',
     ];
 
     private function scheduleDays(Collection $sessions): array

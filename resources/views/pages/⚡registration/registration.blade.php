@@ -1,7 +1,7 @@
 <div>
     <livewire:breadcrumbs title="Registration" category="Registration & Accommodation" />
 
-    <section class="py-16 sm:py-24 bg-base-300 md:-mt-20 px-3">
+    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20 px-3">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="tabs tabs-border gap-x-1 sm:gap-x-2">
                 @forelse ($regions as $region => $categories)

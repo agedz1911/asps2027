@@ -12,10 +12,10 @@
 
     <livewire:breadcrumbs title="Program at Glance" category="Scientific Program" />
 
-    <section class="py-16 sm:py-24 bg-base-300 md:-mt-20">
+    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20">
         <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
             <div class="w-full mb-6 inline-flex flex-col md:flex-row items-start gap-2">
-                <label class="input input-accent rounded-xl input-lg w-full">
+                <label class="input input-primary rounded-xl input-lg w-full">
                     <i class="fa-solid fa-search h-[1em] opacity-50"></i>
                     <input x-model.debounce.200ms="searchTerm" type="text" class="w-full"
                         placeholder="Search session, topic, Room, Speaker..." />
@@ -28,15 +28,15 @@
                 <div class="flex flex-col gap-2">
                     <div class="flex flex-wrap items-center">
                         <a href="{{ asset($downloads->first()->schedule ?? $downloads->first()->atglance) }}"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+                            target="_blank" rel="noopener noreferrer" class="btn btn-neutral btn-sm">
                             <i class="fa fa-download" aria-hidden="true"></i>
                             Download PDF Schedule
                         </a>
-                        <span class="text-xs italic text-secondary/50">
+                        <span class="text-xs italic text-gray-500">
                             Updated {{ \Carbon\Carbon::parse($downloads->first()->updated_at)->format('jS F, Y') }}
                         </span>
                     </div>
-                    <span class="text-xs italic text-secondary/50">
+                    <span class="text-xs italic text-gray-500">
                         The PDF schedule always reflects the most up-to-date information.
                     </span>
                 </div>
@@ -48,7 +48,7 @@
                 <nav class="flex gap-2 overflow-x-auto pb-1" aria-label="Programme dates">
                     @foreach ($days as $index => $day)
                     <button type="button" x-on:click="openTab = {{ $index + 1 }}"
-                        x-bind:class="openTab === {{ $index + 1 }} ? 'bg-accent shadow' : 'bg-base-100 hover:bg-primary text-secondary hover:cursor-pointer'"
+                        x-bind:class="openTab === {{ $index + 1 }} ? 'bg-warning shadow' : 'bg-base-100 hover:bg-accent hover:cursor-pointer'"
                         class="shrink-0 rounded-xl px-4 py-2 text-left transition">
                         {{-- <span class="block text-xs opacity-80">Programme</span> --}}
                         <span class="font-semibold">{{ $day['label'] }}</span>
@@ -58,10 +58,10 @@
 
                 @foreach ($days as $index => $day)
                 <section x-show="openTab === {{ $index + 1 }}" x-cloak
-                    class="overflow-hidden rounded-xl bg-base-300 border border-accent/50 shadow-sm"
+                    class="overflow-hidden rounded-xl bg-base-100 border border-primary/40 shadow-sm"
                     aria-label="{{ $day['label'] }} schedule">
                     @if ($day['sessions']->isEmpty())
-                    <p class="p-6 text-center text-sm text-secondary">
+                    <p class="p-6 text-center text-sm text-neutral">
                         No sessions found for {{ $day['label'] }}.
                     </p>
                     @else

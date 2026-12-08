@@ -1,9 +1,10 @@
-<footer id="footer-contact" class="bg-base-100 border-t-2 border-primary mt-auto">
+<footer id="footer-contact" class="bg-base-200 border-t-2 border-secondary/20 mt-auto">
     <div class="border-b border-primary/20 ">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="text-center">
-                <h3 class="text-4xl font-bold text-accent">ASMIUA × APSSM </h3>
-                <p class="text-sm mt-1 italic">Theme: Advancing Urology in the Asia Pacific</p>
+                <h3 class="text-4xl font-bold text-neutral">ASPS × IPSA </h3>
+                <p class="text-sm mt-1 italic text-accent">Global Collaboration in Pediatric Surgery Toward
+                    A Better ASEAN Pediatric Healthcare</p>
             </div>
         </div>
     </div>
@@ -13,54 +14,52 @@
             <div class="space-y-4">
                 <img src="{{asset('assets/images/logo-dark.png')}}" alt="ASMIUA 2027 × APSSM Logo" class="w-44 md:w-36">
                 <p class="text-xs leading-relaxed text-ivory-muted/80">
-                    The 50th Annual Scientific Meeting of <br> Indonesian Urological Association (ASMIUA 2027) <br>
-                    in conjunction with <br> 21st Biennal Meeting of the <br> Asia Pacific Society for Sexual Medicine
-                    (APSSM)
+                    19th ASEAN Society of Pediatric Surgery Congress (ASPS) <br> in conjunction with <br> 4th Indonesian Pediatric Surgeon Association (IPSA)
                 </p>
                 <div class="flex gap-3 pt-1">
                     <a href="#" aria-label="Instagram"
-                        class="w-9 h-9 rounded-lg bg-obsidian-card border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
+                        class="w-9 h-9 rounded-lg bg-primary/50 border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
                             class="fa-brands fa-instagram"></i></a>
                     <a href="#" aria-label="WhatsApp"
-                        class="w-9 h-9 rounded-lg bg-obsidian-card border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
+                        class="w-9 h-9 rounded-lg bg-primary/50 border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
                             class="fa-brands fa-whatsapp"></i></a>
                     <a href="#" aria-label="Mobile"
-                        class="w-9 h-9 rounded-lg bg-obsidian-card border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
+                        class="w-9 h-9 rounded-lg bg-primary/50 border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
                             class="fa-solid fa-mobile-screen-button"></i></a>
                 </div>
             </div>
 
             <!-- Quick Links -->
             <div>
-                <h4 class="font-extrabold text-accent text-sm uppercase tracking-widest mb-4">Quick Navigation</h4>
+                <h4 class="font-extrabold text-neutral text-sm uppercase tracking-widest mb-4">Quick Navigation</h4>
                 <ul class="space-y-2.5 text-sm">
-                    <li><a class="hover:text-accent transition-colors">Welcome Messages</a></li>
-                    <li><a class="hover:text-accent transition-colors">Faculties</a></li>
-                    <li><a class="hover:text-accent transition-colors">Scientific Program</a></li>
-                    <li><a class="hover:text-accent transition-colo>Registration</a></li>
-                    <li><a  class=" hover:text-accent transition-crs">Submission</a></li>
+                    <li><a href="{{route('welcome-message')}}" class="hover:text-accent transition-colors">Welcome Messages</a></li>
+                    <li><a href="{{route('faculties')}}" class="hover:text-accent transition-colors">Faculties</a></li>
+                    <li><a href="{{route('at-glance')}}" class="hover:text-accent transition-colors">Scientific Program</a></li>
+                    <li><a href="{{route('reg&acc')}}" class="hover:text-accent transition-colors">Registration</a></li>
+                    <li><a href="{{route('submission-abstract')}}" class="hover:text-accent transition-colors">Submission</a></li>
                     <li><a class="hover:text-accent transition-colors">Venue</a></li>
                 </ul>
             </div>
 
             <!-- Congress Secretariat -->
             <div>
-                <h4 class="font-extrabold text-accent text-sm uppercase tracking-wider mb-4">Congress Secretariat
+                <h4 class="font-extrabold text-neutral text-sm uppercase tracking-wider mb-4">Congress Secretariat
                 </h4>
-                <ul class="space-y-3 text-sm text-ivory-muted">
+                <ul class="space-y-3 text-sm">
                     <li class="flex items-start gap-2.5">
-                        <i class="fa-solid fa-location-dot text-primary mt-1"></i>
+                        <i class="fa-solid fa-location-dot text-neutral mt-1"></i>
                         <span>Kompleks Perkantoran
                             Duta Merlin Blok C/35
                             Jl. Gajah Mada 3 - 5, Jakarta, Indonesia</span>
                     </li>
                     <li class="flex items-center gap-2.5">
-                        <i class="fa-solid fa-envelope text-primary"></i>
-                        <a href="mailto:asmiua-apssm2027@pharma-pro.com"
-                            class="hover:text-accent">asmiua-apssm2027@pharma-pro.com</a>
+                        <i class="fa-solid fa-envelope text-neutral"></i>
+                        <a href="mailto:asps2027@pharma-pro.com"
+                            class="hover:text-accent">asps2027@pharma-pro.com</a>
                     </li>
                     <li class="flex items-center gap-2.5">
-                        <i class="fa-solid fa-phone text-primary"></i>
+                        <i class="fa-solid fa-phone text-neutral"></i>
                         <span>+62 21 6386-9502</span>
                     </li>
                 </ul>
@@ -68,13 +67,13 @@
         </div>
 
     </div>
-    <div class="sm:py-5 py-2 bg-base-300 border-t border-primary/15 ">
-    <div class="w-full max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-secondary/30">
-        <p>MIS - IT Pharma-Pro © {{ now()->year }}</p>
-        <div class="flex gap-5">
-            <a class="hover:text-accent hover:cursor-pointer">Privacy Policy</a>
-            <a class="hover:text-accent hover:cursor-pointer">Terms & Conditions</a>
+    <div class="sm:py-5 py-2 bg-neutral border-t border-primary">
+        <div class="w-full max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white">
+            <p>MIS - IT Pharma-Pro © {{ now()->year }}</p>
+            <div class="flex gap-5">
+                <a class="hover:text-warning hover:cursor-pointer">Privacy Policy</a>
+                <a class="hover:text-warning hover:cursor-pointer">Terms & Conditions</a>
+            </div>
         </div>
-    </div>    
     </div>
 </footer>

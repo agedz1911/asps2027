@@ -1,9 +1,9 @@
 <div>
-    <section class="w-full pt-24 pb-3 px-2 lg:px-4 bg-base-100">
-        <div class="border-b-2 border-dashed border-secondary/10 pb-10">
+    <section class="w-full pt-24 pb-3 px-2 lg:px-4 bg-base-200">
+        <div class="border-b-2 border-dashed border-primary pb-10">
             <div class="">
                 <div class="text-center pb-6 w-60 m-auto">
-                    <h2 class="mb-1 text-xl text-secondary md:text-3xl font-bold uppercase">SPONSors</h2>
+                    <h2 class="mb-1 text-xl text-neutral md:text-3xl font-extrabold uppercase">SPONSors</h2>
                 </div>
                 <div class="mt-10" x-data="{
                     currentIndex: 0,
@@ -40,13 +40,13 @@
                 }" @resize.window="handleResize()" @mouseenter="stopInterval()" @mouseleave="startInterval()"
                     @focusin="stopInterval()" @focusout="if (! $el.contains($event.relatedTarget)) startInterval()">
                     <div class="mb-4 flex items-center justify-end gap-2 px-2">
-                        <button type="button" class="btn btn-sm btn-outline border border-accent rounded-full"
+                        <button type="button" class="btn btn-sm btn-neutral btn-outline rounded-full"
                             aria-label="Previous sponsors" :disabled="maxIndex === 0" @click="prevSlide()">
-                            <i class="fa-solid text-secondary fa-chevron-left"></i>
+                            <i class="fa-solid fa-chevron-left"></i>
                         </button>
-                        <button type="button" class="btn btn-sm btn-outline border border-accent rounded-full"
+                        <button type="button" class="btn btn-sm btn-neutral btn-outline rounded-full"
                             aria-label="Next sponsors" :disabled="maxIndex === 0" @click="nextSlide()">
-                            <i class="fa-solid text-secondary fa-chevron-right"></i>
+                            <i class="fa-solid fa-chevron-right"></i>
                         </button>
                     </div>
                     <div class="w-full mx-auto overflow-hidden rounded-box px-4 py-8 md:px-6 md:py-12">
@@ -78,7 +78,7 @@
                     </div>
                 </div>
                 <div class="text-center my-10">
-                    <a class="btn btn-accent btn-outline rounded-xl uppercase" href="#">VIEW
+                    <a class="btn btn-neutral btn-outline rounded-xl uppercase" href="#">VIEW
                         MORE Sponsors</a>
                 </div>
             </div>
