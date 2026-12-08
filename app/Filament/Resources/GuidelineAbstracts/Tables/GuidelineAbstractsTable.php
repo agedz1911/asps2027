@@ -19,6 +19,7 @@ class GuidelineAbstractsTable
                 TextColumn::make('categoryAbstract.name')
                     ->searchable()
                     ->sortable(),
+                TextColumn::make('category_id'),
                 TextColumn::make('title')
                     ->searchable(),
                 TextColumn::make('no_urut')

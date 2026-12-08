@@ -4,7 +4,7 @@ use App\Models\ImportantDate;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Important Dates - ASMIUA 2027 x APSSM')]
+new #[Title('Important Dates - 19th ASPS')]
 class extends Component
 {
     public function render()

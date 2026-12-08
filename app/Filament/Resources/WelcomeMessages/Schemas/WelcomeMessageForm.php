@@ -25,6 +25,7 @@ class WelcomeMessageForm
                     ->label('Name 3'),
                 TextInput::make('title3')
                     ->label('Title 3'),
+                TextInput::make('remark'),
                 TextInput::make('no_urut')
                     ->numeric(),
                 Toggle::make('is_active')

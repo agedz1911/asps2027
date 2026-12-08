@@ -5,7 +5,7 @@ use App\Models\RegInfo;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Registration - ASMIUA 2027 x APSSM')]
+new #[Title('Registration & Accommodation - 19th ASPS')]
 class extends Component
 {
     public function render()

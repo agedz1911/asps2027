@@ -13,7 +13,7 @@
                 ])->filter(fn ($person) => filled($person['name']))->values();
                 @endphp
                 <div style="animation-delay: {{ $loop->index * 100 }}ms"
-                    class="opacity-0 animate-fade-up card bg-base-100 rounded-3xl shadow-xl hover:shadow-primary/15 transition-shadow duration-300 border border-t-4 border-primary/30 border-t-primary hover:border-primary py-6 px-1 group hover:cursor-pointer w-full ">
+                    class="opacity-0 animate-fade-up card bg-base-100 rounded-3xl shadow-xl hover:shadow-primary/15 transition-shadow duration-300 border border-t-4 border-primary/50 border-t-primary hover:border-primary py-6 px-1 group hover:cursor-pointer w-full ">
                     <div class="card-body">
                         <div
                             class="text-warning flex flex-wrap gap-x-10 gap-y-6 items-center justify-center md:justify-start mb-4">
@@ -38,14 +38,14 @@
                             </div>
                             @endforeach
                         </div>
-                        <div class="border-t border-primary/30 pt-6 px-1 text-justify text-gray-600">
+                        <div class="border-t border-primary/50 pt-6 px-1 text-justify text-gray-600">
                             {!! str($message->description)->markdown()->sanitizeHtml() !!}
                         </div>
                         <div
-                            class="mt-4 card-footer border-t border-primary/30 flex flex-wrap gap-x-10 gap-y-4 justify-center md:justify-start">
+                            class="mt-4 card-footer border-t border-primary/50 flex flex-wrap gap-x-10 gap-y-4 justify-center md:justify-start">
                             @foreach ($people as $person)
                             <div class="flex flex-col gap-1 mt-5">
-                                <p class="text-xs text-slate-500">Regards,</p>
+                                <p class="text-xs text-slate-500">{{ $message->remark }},</p>
                                 <h3 class="font-bold text-lg text-neutral mt-2">{{ $person['name'] }}</h3>
                                 <p class="text-xs text-warning mt-1">{{ $person['title'] }}</p>
                             </div>

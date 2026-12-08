@@ -1,7 +1,7 @@
 <div class="fixed inset-x-0 top-0 z-50 transition-all duration-300 border-b border-primary/50"
     x-data="{ scrolled: false, updateScroll() { this.scrolled = window.scrollY >= window.innerHeight / 2 } }"
     x-init="updateScroll()" @scroll.window="updateScroll()" @resize.window="updateScroll()"
-    :class="scrolled ? 'bg-base-100 shadow-xl' : 'bg-base-100/80 lg:shadow-none shadow-xl'">
+    :class="scrolled ? 'bg-base-100 shadow-xl' : 'bg-base-100/60 lg:shadow-none shadow-xl'">
 
     <x-section.topbar />
 

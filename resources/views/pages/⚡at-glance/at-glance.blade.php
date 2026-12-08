@@ -43,7 +43,6 @@
                 @endif
             </div>
 
-
             <div x-data="{ openTab: 1 }" class="space-y-4 ">
                 <nav class="flex gap-2 overflow-x-auto pb-1" aria-label="Programme dates">
                     @foreach ($days as $index => $day)
@@ -58,7 +57,7 @@
 
                 @foreach ($days as $index => $day)
                 <section x-show="openTab === {{ $index + 1 }}" x-cloak
-                    class="overflow-hidden rounded-xl bg-base-100 border border-primary/40 shadow-sm"
+                    class="overflow-hidden rounded-xl bg-base-100 border border-primary shadow-sm"
                     aria-label="{{ $day['label'] }} schedule">
                     @if ($day['sessions']->isEmpty())
                     <p class="p-6 text-center text-sm text-neutral">
@@ -69,24 +68,24 @@
                         <div class="grid min-w-max text-xs"
                             style="grid-template-columns: 96px repeat({{ $day['rooms']->count() }}, minmax(150px, 1fr));">
                             <div
-                                class="sticky left-0 top-0 z-30 flex items-center bg-base-300 p-3 font-semibold text-secondary">
+                                class="sticky left-0 top-0 z-30 flex items-center bg-base-100 p-3 font-semibold text-neutral">
                                 TIME
                             </div>
                             @foreach ($day['rooms'] as $roomName)
                             <div
-                                class="sticky top-0 z-20 border-l border-accent/30 bg-base-300 p-3 text-center font-semibold text-secondary">
+                                class="sticky top-0 z-20 border-l border-primary/50 bg-base-100 p-3 text-center font-semibold text-neutral">
                                 {{ $roomName }}
                             </div>
                             @endforeach
 
                             @foreach ($day['timeSlots'] as $slot)
                             <div
-                                class="sticky left-0 z-10 flex items-center border-t border-accent/30 bg-base-300 p-3 font-semibold text-secondary">
+                                class="sticky left-0 z-10 flex items-center border-t border-primary/50 bg-base-100 p-3 font-semibold text-neutral">
                                 {{ $slot['time'] ?: 'Time to be announced' }}
                             </div>
 
                             @foreach ($slot['rooms'] as $room)
-                            <div class="min-h-21 border-l border-t border-accent/30 p-1">
+                            <div class="min-h-21 border-l border-t border-primary/50 p-1">
                                 @foreach ($room['sessions'] as $session)
                                 <button type="button"
                                     data-search-text="{{ \Illuminate\Support\Str::lower(implode(' ', array_filter([
@@ -99,12 +98,12 @@
                                         $session->schedules->pluck('speaker')->implode(' '),
                                     ]))) }}"
                                     x-bind:class="searchTerm.trim()
-                                        ? (matchesSearch($el.dataset.searchText) ? 'ring-2 ring-amber-400 shadow-lg' : 'opacity-25')
+                                        ? (matchesSearch($el.dataset.searchText) ? 'ring-2 ring-neutral-400 shadow-lg' : 'opacity-25')
                                         : ''"
                                     onclick="document.getElementById('session-{{ $session->id }}').showModal()"
-                                    class="mb-1 block min-h-19 w-full rounded-lg border border-accent/30 bg-accent/10 p-2 text-left transition hover:ring-2 hover:ring-primary">
+                                    class="mb-1 block min-h-19 w-full rounded-lg border border-neutral/30 bg-neutral/10 p-2 text-left transition hover:ring-2 hover:ring-warning">
                                     <span
-                                        class="mb-1 inline-block rounded-full bg-primary/50 px-2 py-0.5 text-[10px] font-semibold uppercase text-secondary">
+                                        class="mb-1 inline-block rounded-full bg-warning px-2 py-0.5 text-[10px] font-semibold uppercase">
                                         {{ $session->categorySession?->name ?: 'Session' }}
                                     </span>
                                     <span class="block font-semibold leading-tight">
@@ -118,13 +117,13 @@
                                 </button>
 
                                 <dialog id="session-{{ $session->id }}" class="modal">
-                                    <div class="modal-box max-h-[85vh] w-11/12 max-w-5xl text-left bg-base-300">
+                                    <div class="modal-box max-h-[85vh] w-11/12 max-w-5xl text-left bg-base-100">
                                         <div class="flex items-start justify-between gap-4">
                                             <div>
                                                 <span class="badge badge-primary badge-sm">
                                                     {{ $session->categorySession?->name ?: 'Session' }}
                                                 </span>
-                                                <h2 class="mt-2 text-xl font-bold text-secondary">
+                                                <h2 class="mt-2 text-xl font-bold text-neutral">
                                                     {{ $session->title ?: 'Untitled session' }}
                                                 </h2>
                                             </div>
@@ -135,16 +134,16 @@
                                         </div>
 
                                         <dl class="mt-5 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
-                                            <dt class="text-secondary">Date</dt>
+                                            <dt class="text-neutral">Date</dt>
                                             <dd>{{ \Carbon\Carbon::parse($session->date)->format('d F Y') }}</dd>
-                                            <dt class="text-secondary">Time</dt>
+                                            <dt class="text-neutral">Time</dt>
                                             <dd>{{ $session->time ?: 'To be announced' }}</dd>
-                                            <dt class="text-secondary">Room</dt>
+                                            <dt class="text-neutral">Room</dt>
                                             <dd>{{ $session->room?->name ?: 'To be announced' }}</dd>
-                                            <dt class="text-secondary">Moderator</dt>
+                                            <dt class="text-neutral">Moderator</dt>
                                             <dd>{{ $session->moderator ?: 'To be announced' }}</dd>
                                             @if ($session->panelist)
-                                            <dt class="text-secondary">Panelist</dt>
+                                            <dt class="text-neutral">Panelist</dt>
                                             <dd>{{ $session->panelist }}</dd>
                                             @endif
                                         </dl>

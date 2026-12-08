@@ -4,7 +4,7 @@ use App\Models\CategoryCommittee;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Organizing Committee - ASMIUA 2027 x APSSM')]
+new #[Title('Organizing Committee - 19th ASPS')]
 class extends Component
 {
     public bool $ready = false;

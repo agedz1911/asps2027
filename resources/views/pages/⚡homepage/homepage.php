@@ -5,7 +5,7 @@ use App\Models\GuidelineAbstract;
 use Livewire\Attributes\Title;
 
 new
-    #[Title('50th ASMIUA in conjunction with 21th APSSM')]
+    #[Title('19th ASPS in conjunction with 4th IPSA')]
     class extends Component
     {
         // public GuidelineAbstract $guidelineAbstract;

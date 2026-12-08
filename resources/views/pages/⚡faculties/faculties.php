@@ -5,7 +5,7 @@ use App\Models\Faculty;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Faculties - ASMIUA 2027 x APSSM')]
+new #[Title('Faculties - 19th ASPS')]
 class extends Component
 {
     public string $searchTerm = '';
