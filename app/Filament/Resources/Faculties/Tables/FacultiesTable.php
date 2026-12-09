@@ -19,7 +19,8 @@ class FacultiesTable
     {
         return $table
             ->columns([
-                ImageColumn::make('image'),
+                ImageColumn::make('image')
+                    ->disk('public'),
                 TextColumn::make('name')
                     ->searchable(),
                 TextColumn::make('country')
@@ -38,8 +39,7 @@ class FacultiesTable
                     ->searchable()
                     ->sortable(),
                 TextColumn::make('schedules.topic_title')
-                    ->label('Topics')
-                    ,
+                    ->label('Topics'),
                 ToggleColumn::make('is_active'),
                 TextColumn::make('created_at')
                     ->dateTime()

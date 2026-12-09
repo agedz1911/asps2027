@@ -18,17 +18,20 @@ class WelcomeMessagesTable
     {
         return $table
             ->columns([
-                ImageColumn::make('image'),
+                ImageColumn::make('image')
+                    ->disk('public'),
                 TextColumn::make('name')
                     ->searchable(),
                 TextColumn::make('title')
                     ->searchable(),
-                ImageColumn::make('image2'),
+                ImageColumn::make('image2')
+                    ->disk('public'),
                 TextColumn::make('name2')
                     ->searchable(),
                 TextColumn::make('title2')
                     ->searchable(),
-                ImageColumn::make('image3'),
+                ImageColumn::make('image3')
+                    ->disk('public'),
                 TextColumn::make('name3')
                     ->searchable(),
                 TextColumn::make('title3')

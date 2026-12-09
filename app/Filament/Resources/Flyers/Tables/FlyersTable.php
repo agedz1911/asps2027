@@ -18,7 +18,8 @@ class FlyersTable
     {
         return $table
             ->columns([
-                ImageColumn::make('image'),
+                ImageColumn::make('image')
+                    ->disk('public'),
                 TextColumn::make('title')
                     ->searchable(),
                 TextColumn::make('description')

@@ -24,7 +24,8 @@ class AccommodationsTable
                 TextColumn::make('hotel_name')
                     ->description(fn(Accommodation $record): string => 'Rating: ' .  $record->hotel_star)
                     ->searchable(),
-                ImageColumn::make('image'),
+                ImageColumn::make('image')
+                    ->storage('public'),
                 TextColumn::make('distance'),
                 TextColumn::make('idr_price')
                     ->sortable()

@@ -81,7 +81,7 @@
                 <div class="relative w-48 h-48 mx-auto mb-4">
                     <div
                         class="w-full h-full rounded-full p-1 bg-linear-to-br from-secondary via-primary to-secondary shadow-lg">
-                        <img src="{{ asset($faculty->image) }}"
+                        <img src="{{ asset('storage/' . $faculty->image) }}"
                             onerror="this.src='https://placehold.co/400x400/e4e4e4/f5921d?text={{ $faculty->name }}'"
                             alt="{{ $faculty->name }}"
                             class="w-full h-full rounded-full object-cover object-top border-2 border-neutral group-hover:scale-105 transition-transform duration-500" />
@@ -105,7 +105,7 @@
                         <div class="w-20 h-20 mx-auto">
                             <div
                                 class="w-full h-full rounded-full p-1 bg-linear-to-br from-secondary via-primary to-secondary shadow-lg">
-                                <img src="{{ asset($faculty->image) }}"
+                                <img src="{{ asset('storage/' . $faculty->image) }}"
                                     onerror="this.src='https://placehold.co/400x400/e4e4e4/f5921d?text={{ $faculty->name }}'"
                                     alt="{{ $faculty->name }}"
                                     class="w-full h-full rounded-full object-cover object-top border-2 border-neutral group-hover:scale-105 transition-transform duration-500" />

@@ -22,7 +22,7 @@
                                 <div class="{{ $people->count() > 1 ? 'w-24 h-24' : 'w-32 h-32' }} shrink-0">
                                     <div
                                         class="w-full h-full rounded-full p-1 bg-linear-to-br from-secondary via-neutral to-secondary shadow-lg">
-                                        <img src="{{ asset($person['image']) }}"
+                                        <img src="{{ asset('storage/' . $person['image']) }}"
                                             onerror="this.src='https://placehold.co/400x400/e4e4e4/f5921d?text={{ urlencode($person['name']) }}'"
                                             alt="{{ $person['name'] }}"
                                             class="w-full h-full rounded-full object-cover object-top border-2 border-warning group-hover:scale-105 transition-transform duration-500" />

@@ -28,7 +28,7 @@
                     <div class="relative w-48 h-48 mx-auto mb-4">
                         <div
                             class="w-full h-full rounded-2xl p-1 bg-linear-to-br from-secondary via-primary to-secondary shadow-lg">
-                            <img src="{{ asset($committee->image) }}"
+                            <img src="{{ asset('storage/' . $committee->image) }}"
                                 onerror="this.src='https://placehold.co/400x400/e4e4e4/f5921d?text={{ urlencode($committee->name) }}'"
                                 alt="{{ $committee->name }}" loading="lazy"
                                 class="w-full h-full rounded-2xl object-cover object-top border-2 border-neutral group-hover:scale-105 transition-transform duration-500" />

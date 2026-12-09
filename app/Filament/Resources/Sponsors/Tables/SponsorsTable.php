@@ -20,6 +20,7 @@ class SponsorsTable
         return $table
             ->columns([
                 ImageColumn::make('logo')
+                    ->disk('public')
                     ->label('Company Logo'),
                 TextColumn::make('company')
                     ->label('Name')
