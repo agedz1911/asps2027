@@ -120,10 +120,10 @@
               Join us
             </span>
             <h2 class="text-3xl sm:text-5xl font-bold text-neutral tracking-wide uppercase">
-              Bali Awaits
+              Yogyakarta Awaits
             </h2>
             <p class="text-neutral/70 pt-1 text-xs sm:text-sm">
-              22 - 25 September 2027 | Bali Nusa Dua Convention Center (BNDCC), Bali, Indonesia
+              13 - 15 October 2027 | The Alana Yogyakarta Hotel and Convention Center, Yogyakarta, Indonesia
             </p>
           </div>
           <div id="countdown-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 pt-2">

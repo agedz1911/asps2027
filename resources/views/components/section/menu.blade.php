@@ -23,7 +23,8 @@
             class="absolute left-0 mt-2 w-52 rounded-2xl bg-base-100/70 shadow-xl shadow-primary/40 border border-base-200 py-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 ease-out">
             <a href="{{ route('welcome-message') }}" wire:navigate @if (request()->routeIs('welcome-message'))
                 aria-current="page" @endif
-                class="{{ request()->routeIs('welcome-message') ? 'text-secondary after:w-full' : 'after:w-0' }} block px-4 py-2.5 text-sm hover:text-secondary hover:bg-primary/60 hover:pl-5 transition-all
+                class="{{ request()->routeIs('welcome-message') ? 'text-secondary after:w-full' : 'after:w-0' }} block
+                px-4 py-2.5 text-sm hover:text-secondary hover:bg-primary/60 hover:pl-5 transition-all
                 duration-200">
                 Welcome Message
             </a>
@@ -48,13 +49,44 @@
         </div>
     </div>
 
-    <a href="{{ route('at-glance') }}" wire:navigate @if (request()->routeIs('at-glance')) aria-current="page" @endif
+    <div class="relative group">
+        <button
+            class="{{ request()->routeIs('at-glance') || request()->routeIs('topics') ? 'text-secondary after:w-full' : 'after:w-0' }} flex items-center gap-1.5 py-2 text-sm font-medium  group-hover:text-secondary transition-all duration-300 group-hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-secondary after:rounded-full after:transition-all after:duration-300 after:ease-out group-hover:after:w-full">
+            <span>Programme</span>
+            <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+        </button>
+
+        <!-- Dropdown Panel -->
+        <div
+            class="absolute left-0 mt-2 w-52 rounded-2xl bg-base-100/70 shadow-xl shadow-primary/40 border border-base-200 py-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 ease-out">
+            <a href="{{ route('topics') }}" wire:navigate @if (request()->routeIs('topics'))
+                aria-current="page" @endif
+                class="{{ request()->routeIs('topics') ? 'text-secondary after:w-full' : 'after:w-0' }} block px-4
+                py-2.5 text-sm hover:text-secondary hover:bg-primary/60 hover:pl-5 transition-all
+                duration-200">
+                Topics
+            </a>
+            <a href="{{ route('at-glance') }}" wire:navigate @if (request()->routeIs('at-glance'))
+                aria-current="page" @endif
+                class="{{ request()->routeIs('at-glance') ? 'text-secondary after:w-full' : 'after:w-0' }} block px-4
+                py-2.5 text-sm hover:text-secondary hover:bg-primary/60 hover:pl-5 transition-all
+                duration-200">
+                Program at Glance
+            </a>
+        </div>
+    </div>
+
+    {{-- <a href="{{ route('at-glance') }}" wire:navigate @if (request()->routeIs('at-glance')) aria-current="page"
+        @endif
         class="{{ request()->routeIs('at-glance') ? 'text-secondary after:w-full' : 'after:w-0' }} relative py-2 text-sm
         font-medium hover:text-secondary transition-all duration-300 hover:-translate-y-0.5 after:content-['']
         after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-secondary after:rounded-full
         after:transition-all after:duration-300 after:ease-out hover:after:w-full">
         Scientific Program
-    </a>
+    </a> --}}
 
     <!-- Item Hover dengan Garis Bawah Meluncur -->
     <a href="{{ route('reg&acc') }}" wire:navigate @if (request()->routeIs('reg&acc')) aria-current="page" @endif
@@ -83,7 +115,8 @@
             class="absolute left-0 mt-2 w-52 rounded-2xl bg-base-100/70 shadow-xl shadow-primary/40 border border-base-200 py-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 ease-out">
             <a href="{{ route('submission-abstract') }}" wire:navigate @if (request()->routeIs('submission-abstract'))
                 aria-current="page" @endif
-                class="{{ request()->routeIs('submission-abstract') ? 'text-secondary after:w-full' : 'after:w-0' }} block
+                class="{{ request()->routeIs('submission-abstract') ? 'text-secondary after:w-full' : 'after:w-0' }}
+                block
                 px-4 py-2.5 text-sm hover:text-secondary hover:bg-primary/60 hover:pl-5 transition-all duration-200">
                 Abstract Submission
             </a>
@@ -126,7 +159,7 @@
         </div>
     </div>
 
-    <a href="#" class="btn btn-neutral btn-sm">
+    <a href="{{ route('contact') }}" wire:navigate class="btn btn-neutral btn-sm">
         <i class="fas fa-envelope mr-2"></i>
         Contact
     </a>

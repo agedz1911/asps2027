@@ -62,6 +62,10 @@
                         <i class="fa-solid fa-phone text-neutral"></i>
                         <span>+62 21 6386-9502</span>
                     </li>
+                    <li class="flex items-center gap-2.5">
+                        <i class="fa-brands fa-whatsapp text-neutral"></i>
+                        <a href="https://wa.me/+628170032730" class="hover:text-accent">+62 817-0032-730</a>
+                    </li>
                 </ul>
             </div>
         </div>

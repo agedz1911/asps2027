@@ -139,7 +139,7 @@
                     <i class="fa-regular w-5 h-5 font-bold fa-file-powerpoint"></i>
                 </div>
                 <h3 class="text-lg font-bold tracking-wider text-slate-600 group-hover:text-neutral transition-colors">
-                    Scientific Schedule
+                    Topics
                 </h3>
                 <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
                     Learn more

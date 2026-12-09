@@ -29,15 +29,19 @@
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
-            <a href="{{ route('reg&acc') }}" wire:navigate
-                class="{{ request()->routeIs('reg&acc') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Registration
-                & Accommodation
+            <a href="{{ route('topics') }}" wire:navigate
+                class="{{ request()->routeIs('topics') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Topics
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
             <a href="{{ route('at-glance') }}" wire:navigate
-                class="{{ request()->routeIs('at-glance') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Scientific
-                Program
+                class="{{ request()->routeIs('at-glance') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Program at Glance
+                <i class="fa-solid fa-angle-right"></i></a>
+        </li>
+        <li>
+            <a href="{{ route('reg&acc') }}" wire:navigate
+                class="{{ request()->routeIs('reg&acc') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Registration
+                & Accommodation
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
@@ -76,7 +80,7 @@
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
-            <button class="btn btn-accent"><i class="fas fa-envelope mr-2"></i>Contact</button>
+            <a href="{{ route('contact') }}" wire:navigate class="btn btn-accent"><i class="fas fa-envelope mr-2"></i>Contact</a>
         </li>
 
     </ul>
