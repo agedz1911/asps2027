@@ -12,3 +12,5 @@ Route::livewire('/program-at-glance', 'pages::at-glance')->name('at-glance');
 Route::livewire('/topics', 'pages::topics')->name('topics');
 Route::livewire('/submission-abstract', 'pages::submission-abstract')->name('submission-abstract');
 Route::livewire('/contact', 'pages::contact')->name('contact');
+Route::livewire('/venue', 'pages::venue')->name('venue');
+Route::livewire('/visiting', 'pages::visiting')->name('visiting');

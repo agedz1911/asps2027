@@ -16,7 +16,7 @@
 
         <div class="flex flex-wrap justify-center gap-5 [&>a]:w-[calc((100%-1.25rem)/2)] lg:[&>a]:w-[calc((100%-3.75rem)/4)]">
             <!-- Card 1 -->
-            <a href="{{route('welcome-message')}}" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('welcome-message')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa-regular w-5 h-5 font-bold fa-message"></i>
                 </div>
@@ -29,7 +29,7 @@
                 </span>
                 <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-neutral group-hover:w-full transition-all duration-300"></span>
             </a>
-            <a href="{{route('committee')}}" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('committee')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa w-5 h-5 font-bold fa-users"></i>
                 </div>
@@ -42,7 +42,7 @@
                 </span>
                 <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-neutral group-hover:w-full transition-all duration-300"></span>
             </a>
-            <a href="{{route('faculties')}}" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('faculties')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa w-5 h-5 font-bold fa-user-graduate"></i>
                 </div>
@@ -55,7 +55,7 @@
                 </span>
                 <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-neutral group-hover:w-full transition-all duration-300"></span>
             </a>
-            <a href="{{route('important-dates')}}" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('important-dates')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa w-5 h-5 font-bold fa-calendar"></i>
                 </div>
@@ -75,7 +75,7 @@
 
         <div class="flex flex-wrap justify-center gap-5 [&>a]:w-[calc((100%-1.25rem)/2)] lg:[&>a]:w-[calc((100%-3.75rem)/4)]">
             <!-- Card 1 -->
-            <a href="{{route('submission-abstract')}}" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('submission-abstract')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa-solid w-5 h-5 font-bold fa-file-upload"></i>
                 </div>
@@ -93,7 +93,7 @@
                     <i class="fa-regular w-5 h-5 font-bold fa-calendar-days"></i>
                 </div>
                 <h3 class="text-lg font-bold tracking-wider text-slate-600 group-hover:text-neutral transition-colors">
-                   Free Paper Schedule
+                    Free Paper Schedule
                 </h3>
                 <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
                     Read more
@@ -106,7 +106,7 @@
                     <i class="fa-regular w-5 h-5 font-bold fa-file-lines"></i>
                 </div>
                 <h3 class="text-lg font-bold tracking-wider text-slate-600 group-hover:text-neutral transition-colors">
-                   Free Paper Presentation Submission
+                    Free Paper Presentation Submission
                 </h3>
                 <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
                     Submit
@@ -121,7 +121,7 @@
 
         <div class="flex flex-wrap justify-center gap-5 [&>a]:w-[calc((100%-1.25rem)/2)] lg:[&>a]:w-[calc((100%-3.75rem)/4)]">
             <!-- Card 1 -->
-            <a href="{{route('at-glance')}}" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('at-glance')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa-solid w-5 h-5 font-bold fa-chalkboard-user"></i>
                 </div>
@@ -147,7 +147,7 @@
                 </span>
                 <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-neutral group-hover:w-full transition-all duration-300"></span>
             </a>
-            <a href="{{route('reg&acc')}}" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('reg&acc')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa w-5 h-5 font-bold fa-user-pen"></i>
                 </div>
@@ -180,7 +180,7 @@
 
         <div class="flex flex-wrap justify-center gap-5 [&>a]:w-[calc((100%-1.25rem)/2)] lg:[&>a]:w-[calc((100%-3.75rem)/4)]">
             <!-- Card 1 -->
-             <a href="javascript:void(0)" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="javascript:void(0)" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa-regular w-5 h-5 font-bold fa-handshake"></i>
                 </div>
@@ -193,7 +193,7 @@
                 </span>
                 <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-neutral group-hover:w-full transition-all duration-300"></span>
             </a>
-            <a href="javascript:void(0)" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('venue')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa-regular w-5 h-5 font-bold fa-building"></i>
                 </div>
@@ -206,12 +206,12 @@
                 </span>
                 <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-neutral group-hover:w-full transition-all duration-300"></span>
             </a>
-            <a href="javascript:void(0)" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('visiting')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa w-5 h-5 font-bold fa-compass"></i>
                 </div>
                 <h3 class="text-lg font-bold tracking-wider text-slate-600 group-hover:text-neutral transition-colors">
-                   About Bali
+                    About Yogyakarta
                 </h3>
                 <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
                     Explore
