@@ -10,14 +10,14 @@
           <h1 class="text-center md:text-start">
             <span
               class="bg-linear-to-b from-neutral to-secondary bg-clip-text text-transparent w-fit text-3xl sm:text-5xl font-extrabold">
-              19th ASEAN Society of Pediatric Surgery Congress (ASPS)
+              19th ASEAN Society of Pediatric Surgery (ASPS) Congress
             </span>
           </h1>
           <p class="text-lg text-center font-semibold md:text-start italic tracking-wider my-1 text-neutral">in conjunction with</p>
           <h1 class="text-center md:text-start">
             <span
               class="bg-linear-to-t from-neutral to-secondary bg-clip-text text-transparent w-fit text-lg sm:text-2xl font-extrabold">
-              the 4th Indonesian Pediatric Surgeon Association (IPSA)
+              The 4th Indonesian Pediatric Surgeon Association (PERPEDSI)
             </span>
           </h1>
           <p class="my-2 text-accent font-extrabold text-lg">

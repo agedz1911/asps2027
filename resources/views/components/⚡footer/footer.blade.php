@@ -2,7 +2,7 @@
     <div class="border-b border-primary/20 ">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="text-center">
-                <h3 class="text-4xl font-bold text-neutral">ASPS × IPSA </h3>
+                <h3 class="text-4xl font-bold text-neutral">ASPS × PERPEDSI </h3>
                 <p class="text-sm mt-1 italic text-accent">Global Collaboration in Pediatric Surgery Toward
                     A Better ASEAN Pediatric Healthcare</p>
             </div>
@@ -14,7 +14,7 @@
             <div class="space-y-4">
                 <img src="{{asset('assets/images/logo-dark.png')}}" alt="ASMIUA 2027 × APSSM Logo" class="w-44 md:w-36">
                 <p class="text-xs leading-relaxed text-ivory-muted/80">
-                    19th ASEAN Society of Pediatric Surgery Congress (ASPS) <br> in conjunction with <br> 4th Indonesian Pediatric Surgeon Association (IPSA)
+                    19th ASEAN Society of Pediatric Surgery (ASPS) Congress (ASPS) <br> in conjunction with <br> The 4th Indonesian Pediatric Surgeon Association (PERPEDSI)
                 </p>
                 <div class="flex gap-3 pt-1">
                     <a href="#" aria-label="Instagram"

@@ -154,7 +154,7 @@
             </a>
             <a href="#"
                 class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-primary/60 hover:pl-5 transition-all duration-200">
-                About Bali
+                About Yogyakarta
             </a>
         </div>
     </div>
