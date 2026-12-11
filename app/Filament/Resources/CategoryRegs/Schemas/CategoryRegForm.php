@@ -16,6 +16,8 @@ class CategoryRegForm
                     ->required(),
                 TextInput::make('wilayah_registration')
                     ->required(),
+                TextInput::make('currency')
+                    ->nullable(),
                 Toggle::make('is_active')
                     ->default(true),
             ]);

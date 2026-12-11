@@ -101,7 +101,7 @@
             </div>
             <dialog id="faculty-modal-{{ $faculty->id }}" class="modal">
                 <div class="modal-box w-10/12 max-w-6xl bg-base-300">
-                    <div class="inline-flex flex-row gap-4 items-center text-secondary">
+                    <div class="inline-flex flex-row gap-4 items-center">
                         <div class="w-20 h-20 mx-auto">
                             <div
                                 class="w-full h-full rounded-full p-1 bg-linear-to-br from-secondary via-primary to-secondary shadow-lg">
@@ -111,7 +111,7 @@
                                     class="w-full h-full rounded-full object-cover object-top border-2 border-neutral group-hover:scale-105 transition-transform duration-500" />
                             </div>
                         </div>
-                        <div>
+                        <div class="text-gray-700">
                             <p class="mb-0">
                                 <span class="text-lg font-semibold text-neutral">{{ $faculty->name }}</span>
                                 <br>
@@ -125,7 +125,7 @@
                         </div>
                     </div>
                     @if ($faculty->scheduleSessions->isNotEmpty())
-                    <div class="border-t border-accent text-secondary pt-5">
+                    <div class="border-t border-primary text-gray-600 pt-5">
                         <p class="text-lg font-medium">Session as Moderator</p>
                         @foreach ($faculty->scheduleSessions as $session)
                         <div class="flex flex-wrap gap-5">
@@ -133,14 +133,14 @@
                             <p>{{ $session->time }}</p>
                             <p>{{ $session->room?->name }}</p>
                         </div>
-                        <p class="mb-5 border-b border-dashed border-accent pb-3">
+                        <p class="mb-5 border-b border-dashed border-primary pb-3">
                             {{ $session->title }}
                         </p>
                         @endforeach
                     </div>
                     @endif
                     @if ($faculty->schedules->isNotEmpty())
-                    <div class="border-t border-accent text-secondary pt-5">
+                    <div class="border-t border-primary text-gray-600 pt-5">
                         <p class="text-lg font-medium">Topic as Speaker</p>
                         @foreach ($faculty->schedules as $schedule)
                         <div class="flex flex-wrap gap-5">
@@ -150,7 +150,7 @@
                             <p>{{ $schedule->scheduleSession?->room?->name }}</p>
                         </div>
                         <p class="mb-1">{{ $schedule->scheduleSession?->title }}</p>
-                        <p class="mb-5 border-b border-dashed border-accent pb-3">
+                        <p class="mb-5 border-b border-dashed border-primary pb-3">
                             {{ $schedule->topic_title }}
                         </p>
                         @endforeach

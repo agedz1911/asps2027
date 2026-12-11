@@ -67,7 +67,11 @@
                                     </td>
                                     @foreach (['early_bird_reg', 'normal_reg', 'onsite_reg'] as $fee)
                                     <td class="px-6 py-5 text-center font-medium tabular-nums text-base-content">
-                                        {{ $registration->$fee !== null ? number_format($registration->$fee) : '—' }}
+                                        @if ($registration->$fee !== null)
+                                            @if (filled($category->currency)){{ $category->currency }} @endif{{ number_format($registration->$fee) }}
+                                        @else
+                                            —
+                                        @endif
                                     </td>
                                     @endforeach
                                     <td class="px-6 py-5 text-center">

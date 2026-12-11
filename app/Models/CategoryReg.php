@@ -14,6 +14,7 @@ class CategoryReg extends Model
         'category_registration',
         'wilayah_registration',
         'is_active',
+        'currency',
     ];
 
     public function registrations(): HasMany

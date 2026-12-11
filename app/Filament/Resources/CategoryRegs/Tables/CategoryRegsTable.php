@@ -21,6 +21,8 @@ class CategoryRegsTable
                     ->searchable(),
                 TextColumn::make('wilayah_registration')
                     ->searchable(),
+                TextColumn::make('currency')
+                    ->searchable(),
                 ToggleColumn::make('is_active'),
                 TextColumn::make('created_at')
                     ->dateTime()

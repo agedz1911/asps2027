@@ -109,3 +109,27 @@ test('registration page shows an empty state when no categories are active', fun
         ->assertSee('No registration categories available.')
         ->assertDontSee('aria-label="Region"', false);
 });
+
+test('each registration fee displays its category currency when available', function () {
+    $rupiah = CategoryReg::create(['category_registration' => 'Local', 'wilayah_registration' => 'Region', 'currency' => 'IDR', 'is_active' => true]);
+    $dollar = CategoryReg::create(['category_registration' => 'Foreign', 'wilayah_registration' => 'Region', 'currency' => 'USD', 'is_active' => true]);
+    $unspecified = CategoryReg::create(['category_registration' => 'Other', 'wilayah_registration' => 'Region', 'is_active' => true]);
+
+    $rupiah->registrations()->create(['title' => 'Local fee', 'early_bird_reg' => 1000000, 'normal_reg' => 0, 'is_Active' => true]);
+    $dollar->registrations()->create(['title' => 'Foreign fee', 'early_bird_reg' => 100, 'normal_reg' => 150, 'onsite_reg' => 200, 'is_Active' => true]);
+    $unspecified->registrations()->create(['title' => 'Other fee', 'early_bird_reg' => 50, 'is_Active' => true]);
+
+    $document = new DOMDocument;
+    $document->loadHTML($this->get(route('reg&acc'))->assertOk()->getContent(), LIBXML_NOERROR | LIBXML_NOWARNING);
+    $xpath = new DOMXPath($document);
+
+    $fees = function (string $title) use ($xpath): array {
+        $cells = $xpath->query("//tr[td[normalize-space(.)='{$title}']]/td[position() >= 2 and position() <= 4]");
+
+        return array_map(fn ($cell) => trim($cell->textContent), iterator_to_array($cells));
+    };
+
+    expect($fees('Local fee'))->toBe(['IDR 1,000,000', 'IDR 0', '—'])
+        ->and($fees('Foreign fee'))->toBe(['USD 100', 'USD 150', 'USD 200'])
+        ->and($fees('Other fee'))->toBe(['50', '—', '—']);
+});

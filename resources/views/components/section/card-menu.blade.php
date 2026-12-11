@@ -134,7 +134,7 @@
                 </span>
                 <span class="absolute bottom-0 left-0 h-0.5 w-0 bg-neutral group-hover:w-full transition-all duration-300"></span>
             </a>
-            <a href="javascript:void(0)" class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
+            <a href="{{route('topics')}}" wire:navigate class="group relative overflow-hidden rounded-2xl bg-primary/30 p-6 sm:p-7 border border-primary shadow-xs hover:shadow-lg hover:border-primary transition-all duration-300 hover:-translate-y-1">
                 <div class="w-11 h-11 rounded-xl bg-primary flex items-center justify-center mb-5 group-hover:bg-neutral group-hover:text-white transition-colors duration-300">
                     <i class="fa-regular w-5 h-5 font-bold fa-file-powerpoint"></i>
                 </div>

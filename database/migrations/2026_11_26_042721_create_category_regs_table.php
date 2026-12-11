@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('category_registration');
             $table->string('wilayah_registration');
+            $table->string('currency')->nullable();
             $table->boolean('is_active')->nullable();
             $table->timestamps();
         });

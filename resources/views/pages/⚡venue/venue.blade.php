@@ -41,7 +41,8 @@
                                     <span class="badge bg-warning border-none font-bold text-xs">{{
                                         $mainPicture->caption }}</span>
                                     <p class="font-display font-bold text-white text-lg mt-1">
-                                        {{ $mainPicture->title }}</p>
+                                        {{ $mainPicture->title }}
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -60,6 +61,19 @@
                         </div>
                         @endforeach
                     </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="bg-base-100 border border-primary p-4 rounded-2xl shadow-sm">
+                    <i class="fa-solid fa-bed text-warning text-xl mb-2"></i>
+                    <h4 class="font-bold text-neutral text-sm">The Perfect Place with Everything You Need to Relax</h4>
+                    <p class="text-xs text-gray-500 mt-1 text-justify">Alana Yogyakarta features 264 luxurious rooms and suites, showcasing a contemporary design infused with Javanese traditions. The hotel is a sanctuary equipped with everything you need to unwind—from 4-star amenities and personalized service to a spa, swimming pool, kids' club, executive lounge, dining options, and efficient meeting facilities.</p>
+                </div>
+                <div class="bg-base-100 border border-primary p-4 rounded-2xl shadow-sm">
+                    <i class="fa-solid fa-hotel text-warning text-xl mb-2"></i>
+                    <h4 class="font-bold text-neutral text-sm">Prepare for an Exceptional and Memorable Meeting Experience</h4>
+                    <p class="text-xs text-gray-500 mt-1 text-justify">
+                        The meeting spaces at The Alana Yogyakarta cater to a wide range of requirements and needs, from small-scale corporate presentations to large-scale conferences. The 2,800-square-meter indoor exhibition space can accommodate up to 3,000 guests.</p>
                 </div>
             </div>
             <div class="mt-8 py-2 overflow-hidden">

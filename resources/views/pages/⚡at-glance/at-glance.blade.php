@@ -175,8 +175,8 @@
                                             </table>
                                         </div>
                                         <div class="mt-4 justify-end flex">
-                                            <button class="btn btn-accent btn-sm">
-                                                View Details
+                                            <button class="btn btn-info btn-sm">
+                                                View Details <i class="fas fa-arrow-right ml-2"></i>
                                             </button>
                                         </div>
                                     </div>
