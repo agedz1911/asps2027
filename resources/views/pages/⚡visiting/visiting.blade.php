@@ -23,7 +23,7 @@
                         <span>{{ $visit->title }}</span>
                     </div>
                     @if (filled($visit->description))
-                    <p class="text-asps-muted mt-2 max-w-2xl text-sm sm:text-base">
+                    <p class="text-gray-500 mt-2 max-w-2xl text-sm sm:text-base">
                         {{ $visit->description }}
                     </p>
                     @endif
@@ -60,7 +60,7 @@
                         </div>
                     </article>
                     @empty
-                    <p class="text-asps-muted text-sm sm:col-span-2 sm:text-base">
+                    <p class="text-gray-500 text-sm sm:col-span-2 sm:text-base">
                         Belum ada item visiting untuk kategori ini.
                     </p>
                     @endforelse

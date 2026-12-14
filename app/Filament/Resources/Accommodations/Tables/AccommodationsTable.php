@@ -3,16 +3,14 @@
 namespace App\Filament\Resources\Accommodations\Tables;
 
 use App\Models\Accommodation;
-
-use Filament\Tables\Columns\ToggleColumn;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Actions\ReplicateAction;
-use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\ImageColumn;
 use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Columns\ToggleColumn;
 use Filament\Tables\Table;
 
 class AccommodationsTable
@@ -22,10 +20,10 @@ class AccommodationsTable
         return $table
             ->columns([
                 TextColumn::make('hotel_name')
-                    ->description(fn(Accommodation $record): string => 'Rating: ' .  $record->hotel_star)
+                    ->description(fn (Accommodation $record): string => 'Rating: '.$record->hotel_star)
                     ->searchable(),
                 ImageColumn::make('image')
-                    ->storage('public'),
+                    ->disk('public'),
                 TextColumn::make('distance'),
                 TextColumn::make('idr_price')
                     ->sortable()

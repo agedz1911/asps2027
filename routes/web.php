@@ -14,3 +14,5 @@ Route::livewire('/submission-abstract', 'pages::submission-abstract')->name('sub
 Route::livewire('/contact', 'pages::contact')->name('contact');
 Route::livewire('/venue', 'pages::venue')->name('venue');
 Route::livewire('/visiting', 'pages::visiting')->name('visiting');
+Route::livewire('/become-sponsors', 'pages::become-sponsor')->name('become-sponsors');
+Route::livewire('/sponsors', 'pages::sponsor')->name('sponsors');

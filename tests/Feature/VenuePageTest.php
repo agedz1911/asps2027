@@ -30,3 +30,10 @@ test('renders a venue without pictures', function () {
     Livewire::test('pages::venue')
         ->assertSee('Venue without pictures');
 });
+
+test('displays a message when no venue exists', function () {
+    Livewire::test('pages::venue')
+        ->assertOk()
+        ->assertSee('Venue information is not available yet.')
+        ->assertDontSee('The Perfect Place with Everything You Need to Relax');
+});

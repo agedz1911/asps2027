@@ -131,8 +131,8 @@
 
         </div>
     </div>
-    <a href="#"
-        class="relative py-2 text-sm font-medium  hover:text-secondary transition-all duration-300 hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-secondary after:rounded-full after:transition-all after:duration-300 after:ease-out hover:after:w-full">
+    <a href="{{ route('become-sponsors') }}" wire:navigate @if (request()->routeIs('become-sponsors')) aria-current="page" @endif
+        class="{{ request()->routeIs('become-sponsors') || request()->routeIs('sponsors') ? 'text-secondary after:w-full' : 'after:w-0' }} relative py-2 text-sm font-medium  hover:text-secondary transition-all duration-300 hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-secondary after:rounded-full after:transition-all after:duration-300 after:ease-out hover:after:w-full">
         Become a Sponsor
     </a>
     <div class="relative group">

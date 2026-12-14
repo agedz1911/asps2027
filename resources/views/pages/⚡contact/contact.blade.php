@@ -1,7 +1,7 @@
 <div>
     <livewire:breadcrumbs title="Contact Us" category="Contact" />
 
-    {{-- <section class="py-16 sm:py-24 bg-base-200 md:-mt-20">
+    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20">
         <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 justify-items-stretch ">
                 @foreach ($contacts as $contact)
@@ -30,8 +30,8 @@
                 @endforeach
             </div>
         </div>
-    </section> --}}
-    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20">
+    </section>
+    {{-- <section class="py-16 sm:py-24 bg-base-200 md:-mt-20">
         <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 justify-items-stretch ">
 
@@ -119,14 +119,10 @@
                                         class="btn btn-neutral mt-5 btn-sm" target="_blank">View on Google Maps</a>
                                 </div>
                             </div>
-
-
-
                         </div>
-
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </section> --}}
 </div>

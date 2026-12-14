@@ -54,10 +54,10 @@
                             class="grid grid-flow-col auto-cols-[100%] gap-4 transition-transform duration-700 ease-in-out sm:auto-cols-[calc((100%-1rem)/2)] md:auto-cols-[calc((100%-2rem)/3)] lg:auto-cols-[calc((100%-5rem)/6)]"
                             :style="`transform: translateX(calc(-${currentIndex * 100 / visibleItems}% - ${currentIndex / visibleItems}rem))`">
                             @foreach ($sponsors as $sponsor)
-                            <div class="group card bg-base-300 border-t border-primary transition-all duration-300 ease-out hover:shadow-lg hover:shadow-primary/20 motion-safe:hover:-translate-y-1 motion-reduce:transition-none">
+                            <div class="group card bg-base-100 border-t-4 border-primary transition-all duration-300 ease-out hover:shadow-lg hover:shadow-primary/20 motion-safe:hover:-translate-y-1 motion-reduce:transition-none">
                                 <div class="items-center text-center card-body">
-                                    <div class="tooltip tooltip-accent tooltip-bottom" data-tip="{{$sponsor->company}}">
-                                        <span class="text-xs text-secondary font-semibold tracking-wide text-center">
+                                    <div class="tooltip tooltip-warning tooltip-bottom" data-tip="{{$sponsor->company}}">
+                                        <span class="text-xs text-warning font-semibold tracking-wide text-center">
                                         {{$sponsor->catSponsor->name}}
                                     </span>
                                     <div
@@ -67,7 +67,7 @@
                                             {!! $sponsor->logo ? '<img src="' . asset('storage/' . $sponsor->logo) . '"
                                                 class="max-h-full w-auto max-w-full object-contain"
                                                 alt="' . $sponsor->company . '" />' : '<small
-                                                class="text-center text-primary">' . $sponsor->company . '</small>' !!}
+                                                class="text-center text-neutral">' . $sponsor->company . '</small>' !!}
                                         </a>
                                     </div>
                                 </div>
@@ -78,7 +78,7 @@
                     </div>
                 </div>
                 <div class="text-center my-10">
-                    <a class="btn btn-neutral btn-outline rounded-xl uppercase" href="#">VIEW
+                    <a class="btn btn-neutral btn-outline rounded-xl uppercase" href="{{ route('sponsors') }}" wire:navigate>VIEW
                         MORE Sponsors</a>
                 </div>
             </div>

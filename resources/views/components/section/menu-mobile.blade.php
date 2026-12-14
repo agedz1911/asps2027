@@ -63,8 +63,8 @@
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
         <li>
-            <a
-                class="justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Become
+            <a href="{{route('become-sponsors')}}" wire:navigate
+                class="{{ request()->routeIs('become-sponsors') || request()->routeIs('sponsors') ? 'text-neutral' : '' }} justify-between hover:text-neutral after:content-[''] relative after:absolute flex items-center hover:after:items-center transition-all after:transition-all duration-300 after:duration-300 after:bg-neutral hover:ps-3 after:left-0 after:h-0 hover:after:h-1.25 after:w-0 hover:after:w-1.25 after:rounded-full">Become
                 a Sponsor
                 <i class="fa-solid fa-angle-right"></i></a>
         </li>
