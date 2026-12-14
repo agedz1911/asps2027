@@ -6,8 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>{{ $title ?? config('app.name') }}</title>
+    <meta name="description" content=" 19th ASEAN Society of Pediatric Surgery (ASPS) Congress in conjunction with The 4th Indonesian Pediatric Surgeon Association (PERPEDSI)" />
+    <meta name="keywords" content="ASPS, PERPEDSI, Pediatric Surgery, Congress, Indonesia, Pediatric Surgeons" />
+    <meta name="author" content="AV-PRO" />
 
-     <!-- favicon -->
+    <!-- favicon -->
     <link rel="shortcut icon" href="{{ asset('assets/images/favicon.ico') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
