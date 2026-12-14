@@ -3,7 +3,7 @@
 namespace App\Filament\Resources\Venues\Schemas;
 
 use Filament\Forms\Components\MarkdownEditor;
-use Filament\Forms\Components\TextArea;
+use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
 
@@ -16,7 +16,7 @@ class VenueForm
                 TextInput::make('name')
                     ->required(),
                 TextInput::make('url_button'),
-                TextArea::make('caption')
+                Textarea::make('caption')
                     ->columnSpanFull(),
                 MarkdownEditor::make('description')
                     ->columnSpanFull(),
