@@ -7,6 +7,20 @@ use Livewire\Livewire;
 
 uses(RefreshDatabase::class);
 
+test('pages render their content inside the shared fade up container', function (string $route, string $content) {
+    $html = $this->get(route($route))->assertOk()->getContent();
+
+    $document = new DOMDocument;
+    $document->loadHTML($html, LIBXML_NOERROR | LIBXML_NOWARNING);
+    $xpath = new DOMXPath($document);
+
+    expect($xpath->query("//*[contains(concat(' ', normalize-space(@class), ' '), ' page-fade-up ')]//*[contains(text(), '$content')]")->length)->toBeGreaterThan(0);
+})->with([
+    ['homepage', '19th ASEAN Society'],
+    ['venue', 'Venue'],
+    ['sponsors', 'Sponsors'],
+]);
+
 test('displays active sponsors by category and order with progressively smaller cards', function () {
     $first = CategorySponsor::create(['name' => 'First tier', 'is_active' => true]);
     $second = CategorySponsor::create(['name' => 'Second tier', 'is_active' => true]);

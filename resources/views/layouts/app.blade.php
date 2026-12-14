@@ -20,7 +20,9 @@
 
 <body>
     <livewire:header />
-    {{ $slot }}
+    <div class="page-fade-up">
+        {{ $slot }}
+    </div>
     <livewire:footer />
 
     @livewireScripts
