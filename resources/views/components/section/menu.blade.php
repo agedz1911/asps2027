@@ -51,7 +51,7 @@
 
     <div class="relative group">
         <button
-            class="{{ request()->routeIs('at-glance') || request()->routeIs('topics') ? 'text-secondary after:w-full' : 'after:w-0' }} flex items-center gap-1.5 py-2 text-sm font-medium  group-hover:text-secondary transition-all duration-300 group-hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-secondary after:rounded-full after:transition-all after:duration-300 after:ease-out group-hover:after:w-full">
+            class="{{ request()->routeIs('at-glance') || request()->routeIs('schedule') || request()->routeIs('topics') ? 'text-secondary after:w-full' : 'after:w-0' }} flex items-center gap-1.5 py-2 text-sm font-medium  group-hover:text-secondary transition-all duration-300 group-hover:-translate-y-0.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 after:bg-secondary after:rounded-full after:transition-all after:duration-300 after:ease-out group-hover:after:w-full">
             <span>Programme</span>
             <svg class="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none"
                 stroke="currentColor" viewBox="0 0 24 24">
@@ -71,7 +71,7 @@
             </a>
             <a href="{{ route('at-glance') }}" wire:navigate @if (request()->routeIs('at-glance'))
                 aria-current="page" @endif
-                class="{{ request()->routeIs('at-glance') ? 'text-secondary after:w-full' : 'after:w-0' }} block px-4
+                class="{{ request()->routeIs('at-glance') || request()->routeIs('schedule') ? 'text-secondary after:w-full' : 'after:w-0' }} block px-4
                 py-2.5 text-sm hover:text-secondary hover:bg-primary/60 hover:pl-5 transition-all
                 duration-200">
                 Program at Glance

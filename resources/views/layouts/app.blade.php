@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>{{ $title ?? config('app.name') }}</title>
-    <meta name="description" content=" 19th ASEAN Society of Pediatric Surgery (ASPS) Congress in conjunction with The 4th Indonesian Pediatric Surgeon Association (PERPEDSI)" />
+    <meta name="description" content="19th ASEAN Society of Pediatric Surgery (ASPS) Congress in conjunction with The 4th Indonesian Pediatric Surgeon Association (PERPEDSI)" />
     <meta name="keywords" content="ASPS, PERPEDSI, Pediatric Surgery, Congress, Indonesia, Pediatric Surgeons" />
     <meta name="author" content="AV-PRO" />
 

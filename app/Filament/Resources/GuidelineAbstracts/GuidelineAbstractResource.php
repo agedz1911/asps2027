@@ -19,7 +19,7 @@ class GuidelineAbstractResource extends Resource
 {
     protected static ?string $model = GuidelineAbstract::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::DocumentText;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::BookOpen;
 
     // protected static ?string $navigationLabel = 'Category Abstract';
     protected static string|UnitEnum|null $navigationGroup = 'Pages';
