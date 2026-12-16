@@ -5,9 +5,7 @@
             <h2 class="text-3xl sm:text-4xl font-bold bg-linear-to-b from-neutral to-secondary bg-clip-text text-transparent mt-2">
                 Everything you need, in one place
             </h2>
-            <p class="mt-3 text-sm">
-                Plan your participation in the 50th ASMIUA in conjunction with the 21st APSSM in Bali, Indonesia, 22 - 25 September 2027.
-            </p>
+            
         </div>
 
         <div class="group-rule">
